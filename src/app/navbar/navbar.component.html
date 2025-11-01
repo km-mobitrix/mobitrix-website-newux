@@ -1,0 +1,24 @@
+<!-- <div class="toolbar" role="banner" style="width: 100%;">
+    <img width="50" alt="Angular Logo" [routerLink]="['']" src="../assets/images/mobitrix.png" />
+    <!- <span>Mobitrix Enterprise Private Limited</span> 
+    <div class="spacer"></div>
+</div> -->
+
+<nav class="navbar">
+    <div class="logo" [routerLink]="['/new']">
+        <img src="../assets/images/mobitrix.png" alt="Logo" />
+    </div>
+    <div class="menu-toggle" (click)="toggleMenu()">
+        &#9776;
+       
+    </div>
+    <ul [class.active]="menuOpen" class="nav-links">
+        <li><a class="anchor_color" (click)="closeMenu()"[routerLink]="['/']">Home</a></li>
+        <li><a class="anchor_color" (click)="closeMenu()"[routerLink]="['/pricing']">Pricing</a></li>
+        <li><a class="anchor_color" (click)="closeMenu()"[routerLink]="['/about-us']">About us</a></li>
+        <li><a class="anchor_color" (click)="closeMenu()"[routerLink]="['/partner-with-us']">Partner with us</a></li>
+        <li><a class="anchor_color" (click)="closeMenu()"[routerLink]="['/career']">Career</a></li>
+        <!-- <li><a class="anchor_color" (click)="closeMenu()"href="#services">Services</a></li> -->
+        <li><a class="anchor_color" (click)="closeMenu()"[routerLink]="['/contact-us']">Contact us</a></li>
+    </ul>
+</nav>

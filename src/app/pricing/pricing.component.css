@@ -1,0 +1,169 @@
+/* body {
+    margin-left: 5%;
+  } */
+  
+  .each_section {
+    margin-top: 1.8%;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-bottom: 1.8%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+  .flex_container{
+    max-width: 90%;
+  }
+  .main_heading{
+    font-size: 25px;
+    margin-top: 40px;
+    text-align: center;
+    /* margin-left: 45px; */
+  }
+  .sub_parragraph{
+    /* margin-left: 45px */
+    text-align: center;
+
+  }
+  .pricing {
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+  }  
+  .first_color{
+    background-color: #e3f2fd;
+  }
+  .second_color{
+    background-color: #EFE2E8;
+  }
+  .third_color{
+    /* background-color:#fff8e1; */
+    background-color: #d0ede4;
+  }
+  .list {
+    list-style: none;
+    padding-left: 0;
+    background-color: white;
+   /* border: 1px solid rgba(0, 0, 0, 0.5); /* Border color update */
+    border-radius: 8px;
+    /* margin-left: 6%;
+    margin-right: 6%; */
+    margin-top: 2%;
+    padding-top: 2%;
+    padding-bottom: 2%; /* Optional to ensure consistent padding */
+  }
+  .custom-row {
+    display: flex;
+    gap: 20px;
+ /* Ensures items wrap properly on smaller screens */
+  }
+  .button_click{
+    width: 53%;
+    margin-right: 20%;
+    margin-left: 20%;
+    margin-bottom: 5%;
+    border: none;
+    background: rgb(40, 53, 147);
+    color: white;
+    border-radius: 7px;
+    /* font-weight: bolder; */
+    font-size: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .each_section {
+      margin-left: 10px; /* Adjust margin for small screens */
+      margin-right: 10px;
+    }
+    .flex_container{
+      max-width: 100%;
+    }
+   .pricing {
+      padding: 15px; /* Reduce padding for better fit on small screens */
+      flex: 0 0 100%; 
+      margin-bottom: 20px; 
+    }
+  
+    .list {
+      margin-left: 0; /* Remove left margin to prevent overflow */
+      margin-right: 0; /* Remove right margin for better layout */
+      margin-top: 10px; /* Add top margin to create spacing between elements */
+      padding-left: 15px; /* Adjust padding to give some space for the list items */
+    }
+  
+    .custom-row {
+      gap: 10px; 
+      flex-wrap: wrap; 
+    }
+  
+    .first_pricing,
+    .second_pricing {
+      flex: 0 0 100%; 
+      margin-bottom: 20px; 
+    }
+  }
+  
+
+  .list {
+    list-style: none;
+    padding-left: 0;
+    background-color: white;
+    border-radius: 8px;
+    margin-top: 2%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+  }
+  
+  .list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    font-size: 13px;
+  }
+  
+  .list li i {
+    margin-top: 3px; /* vertically align icon with first line of text */
+    flex-shrink: 0;
+  }
+  
+  .list li span {
+    flex: 1;
+  }
+
+  /* Footer Section */
+
+.footer-section {
+  color: #060505;
+  font-weight: 300;
+  display: flex;
+  background-color: #c6c4c9;
+  justify-content: center;
+  align-items: center;
+  height: 10%;
+}
+
+.a_policy {
+  cursor: pointer;
+  color: black;
+  text-decoration: none;
+}
+.pricing-header {
+  display: flex;
+  justify-content: space-between; /* Aligns elements to the edges */
+  align-items: center; /* Vertically centers the content */
+}
+
+.main-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-right: 20px; /* Adds space between heading and the one-liner */
+}
+
+.sub-paragraph {
+  font-size: 1.2rem;
+  color: #2c3e50;
+  margin: 0;
+  font-style: italic;
+  flex-grow: 1; /* Ensures this takes up the remaining space */
+}
+

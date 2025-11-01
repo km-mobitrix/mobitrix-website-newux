@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en" style="height: 100%;">
+
+<head id="hea">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body style="height: 100%;">
+
+    <section class="mobitrix-banner position-relative overflow-hidden" style="height: 120%;">
+        <div class="container-xxl">
+            <div class="row m-0">
+                <div class="col-12 col-md-8 col-lg-6 col-xl-5 padding-top">
+                    <a href="#top"></a>
+                    <div class="col-lg-10">
+                        <h1 class="mobitrix-banner-title">MOBITRIX ENTERPRISE PRIVATE LTD</h1>
+                        <h2 class="mobitrix-banner-subtitle">MOBITRIX Software provides Solution for
+                            Inventory,Production and Order Management. It is and End-to-End fully customizable
+                            and
+                            scalable solution for all your business needs. It is available in on-line mode</h2>
+                        <div class="border div_style">
+                            <h5 class="my-3 px-3" style="color: gold; text-align: center;">Contact us for Demo</h5>
+                            <div>
+
+                                <form [formGroup]="createSetUpForm" (ngSubmit)="onSubmitClick()"
+                                    style="padding-left: 1rem; padding-right: 1rem;">
+                                    <div class="form-margin">
+                                        <input class="form-control form_field" type="text" placeholder="Name*"
+                                            formControlName="name" required>
+                                    </div>
+
+                                    <div class="row gx-1">
+                                        <div class="col-md-6 form-margin">
+                                            <input class="form-control form_field" type="number"
+                                                placeholder="Phone Number*" formControlName="phone" required>
+                                        </div>
+
+                                        <div class="col-md-6 form-margin">
+                                            <input class="form-control form_field" type="email" placeholder="Email Id*"
+                                                formControlName="email" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="row gx-1">
+                                        <div class="form-margin col-md-6">
+                                            <input class="form-control form_field" type="text"
+                                                placeholder="Company Name*" formControlName="companyName" required>
+                                        </div>
+
+                                        <div class="col-md-6 form-margin">
+                                            <select class="form-control input-field form-select"
+                                                formControlName="industryName">
+                                                <option value="" disabled selected hidden>Industry</option>
+                                                <option *ngFor="let industryNames of industries"
+                                                    [value]="industryNames">
+                                                    {{industryNames}}
+                                                </option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="row gx-1">
+
+                                        <div class="col-md-6 form-margin">
+                                            <select class="form-control input-field form-select"
+                                                formControlName="companyType">
+                                                <option value="" disabled selected hidden>Company Type</option>
+                                                <option *ngFor="let companyTypes of types" value="{{ companyTypes }}">
+                                                    {{ companyTypes }}
+                                                </option>
+                                            </select>
+
+
+                                        </div>
+
+                                        <div class="col-md-6 form-margin">
+                                            <select class="form-control input-field form-select"
+                                                formControlName="moduleName">
+                                                <option value="" disabled selected hidden>Module</option>
+                                                <option *ngFor="let moduleNames of modules" value="{{ moduleNames }}">
+                                                    {{ moduleNames }}
+                                                </option>
+                                            </select>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="form-margin">
+                                        <textarea class="form-control form-field-message"
+                                            placeholder="Write your message here*" formControlName="message"></textarea>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary button_Style1">SUBMIT</button>
+
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mobitrix-features heading-padding">
+        <div>
+            <h5 class="mobitrix-section-heading text-center mb-2">Key Features</h5>
+            <span class="heading-line"></span>
+        </div>
+
+        <div class="container--xxl sub-feature-box-wrap">
+            <div class="col-lg-10 px-0">
+                <div class="row sub-feature-box-wrap gx-2 gx-lg-3 justify-content-start">
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">Robust,Scalable and Flexible Mobitrix Software Solution
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                Manage Multiple Stores, Warehouses, Point of Sales with MOBITRIX</div>
+                        </div>
+                    </div>
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                Available both in Browser and Desktop Mode</div>
+                        </div>
+                    </div>
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                Streamline all your business operations</div>
+                        </div>
+                    </div>
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                Optimum Inventory Management using MOBITRIX Auto-Replenishment Module</div>
+                        </div>
+                    </div>
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                Cost Management of MTO,Raw/Semi-Finished and Finished Goods</div>
+                        </div>
+                    </div>
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                Online Cloud Based Mobitrix Software for Realtime Information Access</div>
+                        </div>
+                    </div>
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                <a href="https://1bakeshop.com/" target="_blank">1 BakeShop.com</a> Website For B2C
+                                Customers
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sub-feature-box-block col-sm-6 col-md-4 col-lg-3 col-xl-4">
+                        <div class="sub-feature-box py-2 px-0 d-flex flex-row justify-content-start shadow-none">
+                            <div class="sub-feature-box-media-wrap">
+                                <span class="sub-feature-box-media-object">
+                                    <i class="fa fa-check text-white"></i>
+                                </span>
+                            </div>
+                            <div class="sub-feature-box-title">
+                                GoogleSSO.com Website For B2B Customers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="p-md-2 py-3 py-lg-5 px-lg-3 p-xl-5">
+        <div>
+            <h5 class="mobitrix-section-heading text-center mb-2">Our Modules</h5>
+            <span class="heading-line mb-2 mb-lg-4"></span>
+        </div>
+        <div class="container-xxl">
+            <div class="row g-0 g-md-3">
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('inventory')"
+                    style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/inventoryb.svg" alt=""
+                                style="width: 3rem; margin-left: 0.8rem; margin-bottom: 0,2rem;" />
+                        </span>
+                        <p class="microvertical-title">Inventory</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('order')" style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/ordermanagementb.svg" alt=""
+                                style="margin-bottom: 0.2rem; width: 3.7rem; margin-left: 0.1rem;" />
+                        </span>
+                        <p class="microvertical-title">Order Management</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('production')"
+                    style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/production.svg" alt=""
+                                style="width: 3.4rem; margin-left: 0.4rem; margin-bottom: 0.5rem;" />
+                        </span>
+                        <p class="microvertical-title">Production</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('b2b')" style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/b2b.svg" alt=""
+                                style="width: 3.5rem; margin-left: 0.4rem;" />
+                        </span>
+                        <p class="microvertical-title">B2B</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('b2c')" style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <!-- <img src="../../../../assets/images/b2c.svg" alt="" /> -->
+                        </span>
+                        <p class="microvertical-title">B2C</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('pos')" style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/pos.svg" alt=""
+                                style="width: 3.7rem; margin-left: 0.3rem; margin-bottom: 0.1rem;" />
+                        </span>
+                        <p class="microvertical-title">POS</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('warehouse')"
+                    style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/warehouse.png" alt=""
+                                style="width: 3rem; margin-left: 0.6rem; margin-bottom: 0.3rem;" />
+                        </span>
+                        <p class="microvertical-title">Warehouse Management</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('store')" style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/shop-management.webp" alt=""
+                                style="width: 3rem; margin-left: 0.6rem; margin-bottom: 0.3rem;" />
+                        </span>
+                        <p class="microvertical-title">Store Management</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('crm')" style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/crm.svg" alt=""
+                                style="width: 3.7rem; margin-bottom: 0.4rem; margin-left: 0.2rem" />
+                        </span>
+                        <p class="microvertical-title">CRM</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('report')" style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/reports.svg" alt=""
+                                style="width: 2.2rem; margin-bottom: 0.2rem; margin-left: 1rem " />
+                        </span>
+                        <p class="microvertical-title">Reports</p>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('shipping')"
+                    style="cursor: pointer;">
+                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
+                        <span class="item_icon">
+                            <img src="../../../../assets/images/shippingmanager.svg" alt=""
+                                style="width: 3.8rem; margin-top: 0.3rem;" />
+                        </span>
+                        <p class="microvertical-title">Shipping Management</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--  -->
+    <section id="inventory" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise Inventory Management</h1>
+                <p class="padding-class">Mobitrix Enterprise Inventory Management Software provides a comprehensive
+                    solution to manage
+                    and
+                    track your
+                    inventory. Inventory can be tracked Item Wise/Batch or Lot Wise/Serial Number wise through
+                    multiple
+                    godowns and branches. Our Inventory software also helps you keep track of dead and
+                    slow-moving
+                    stock so that you can move your inventory accordingly.</p>
+            </div>
+        </div>
+
+        <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/inventory.png" alt="" style="width: 55%;" />
+            </div>
+        </div>
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Bulk sale
+                                order
+                                creation through Excel</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>B2C sale
+                                order
+                                creation through API</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/Inventory1.png" alt="" style="width: 75%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="order" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise Order Management</h1>
+                <p class="padding-class">Mobitrix Enterprise offers dynamic functionalities to generate and process
+                    business orders on
+                    the
+                    fly. Our Order Processing Software provides different types of sale order processing
+                    like
+                    sale
+                    orders from Point-Of-Sale, distributors, retailers or as Purchase Orders for stock refilling
+                    or
+                    as
+                    Job Orders for production planning and manufacturing</p>
+            </div>
+        </div>
+
+        <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/best-order-management-software.jpg" alt="" style="width: 50%;" />
+            </div>
+        </div>
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Get orders out
+                                quicker - and more accuratelyl</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Streamlined and
+                                better organised warehouse operations</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Straight forward
+                                invoicing for clients</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Simplify complex
+                                orders with advanced rules</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/Order-Management-System.jpg" alt="" style="width: 100%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="production" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">Mobitrix Enterprise Production Management Software</h1>
+                <p class="padding-class">Mobitrix Enterprise Production Management Software is a
+                    tailor-made
+                    solution, designed to enhance innovation and automation of manufacturing processes for
+                    increased
+                    operational performance. Offering intelligent linking between different modules, it
+                    integrates
+                    business information on a unified platform, automating back-office functions for effective
+                    business process management.
+                </p>
+            </div>
+        </div>
+
+        <!-- <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/inventory.png" alt="" style="width: 70%;" />
+            </div>
+        </div> -->
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Make to
+                                order
+                            </li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Quality
+                                Control/Testing of Raw Material/Sem-Finished Goods/Finished Goods
+                            </li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Wastage
+                                handling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Finished
+                                goods
+                                costing from raw material costs and various overheads</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Range plan
+                                and sampling</li>
+                            <!-- <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                    creation using advanced filters like recently ordered items, new introduced
+                                    items, items ordered by other customers in the same area etc.</li>
+                                <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                    amendment history</li>
+                                <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                    approval system for sale order validation</li> -->
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/production.avif" alt="" style="width: 90%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="b2b" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise B2B</h1>
+                <p class="padding-class">Mobitrix Enerprise B2B/Online Order Management Software is complete solution
+                    for order
+                    booking
+                    and
+                    management through self-serviced/easy to configure cloud based B2B ordering portal.</p>
+            </div>
+        </div>
+
+        <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/B2B.jpg" alt="" style="width: 55%;" />
+            </div>
+        </div>
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Product
+                                catalogue with multiple images</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Customers
+                                can
+                                place orders directly by using Portal</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Stock-in-hand
+                                can be checked while placing orders</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/b2b.avif" alt="" style="width: 90%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="b2c" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise B2C</h1>
+                <p class="padding-class">Mobitrix Enerprise B2C/Online Order Management Software is complete solution
+                    for order
+                    booking
+                    and
+                    management through self-serviced/easy to configure cloud based B2C ordering porta</p>
+            </div>
+        </div>
+
+        <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/b2c.png" alt="" style="width: 50%;" />
+            </div>
+        </div>
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Bulk sale
+                                order
+                                creation through Excel</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>B2C sale
+                                order
+                                creation through API</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/b2c-ecom.png" alt="" style="width: 100%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="pos" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise POS System</h1>
+                <p class="padding-class">Mobitrix Enterprise offers dynamic functionalities to generate and process
+                    business orders on
+                    the
+                    fly. Our Order Processing Software provides different types of sale order processing
+                    like
+                    sale
+                    orders from Point-Of-Sale, distributors, retailers or as Purchase Orders for stock refilling
+                    or
+                    as
+                    Job Orders for production planning and manufacturing</p>
+            </div>
+        </div>
+
+        <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/pos1.jpg" alt="" style="width: 70%;" />
+            </div>
+        </div>
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Advanced
+                                and
+                                fully configurable POS system</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Flexible
+                                Schemes and promotions</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multiple
+                                Payment Modes</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Integrated
+                                with PayTM, Mobikwik</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>We also
+                                provide Wallet payemt System</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/billing.svg" alt="" style="width: 100%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="warehouse" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise Warehouse Management Software</h1>
+                <p class="padding-class">Mobitrix Enterprise offers dynamic functionalities to generate and process
+                    business orders on
+                    the
+                    fly. Our Order Processing Software provides different types of sale order processing
+                    like
+                    sale
+                    orders from Point-Of-Sale, distributors, retailers or as Purchase Orders for stock refilling
+                    or
+                    as
+                    Job Orders for production planning and manufacturing</p>
+            </div>
+        </div>
+
+        <!-- <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/inventory.png" alt="" style="width: 70%;" />
+            </div>
+        </div> -->
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Bulk sale
+                                order
+                                creation through Excel</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>B2C sale
+                                order
+                                creation through API</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/production.avif" alt="" style="width: 90%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="store" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise Store Management Software</h1>
+                <p class="padding-class">Mobitrix Enterprise offers dynamic functionalities to generate and process
+                    business orders on
+                    the
+                    fly. Our Order Processing Software provides different types of sale order processing
+                    like
+                    sale
+                    orders from Point-Of-Sale, distributors, retailers or as Purchase Orders for stock refilling
+                    or
+                    as
+                    Job Orders for production planning and manufacturing</p>
+            </div>
+        </div>
+
+        <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/store-management.jpg" alt="" style="width: 70%;" />
+            </div>
+        </div>
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Bulk sale
+                                order
+                                creation through Excel</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>B2C sale
+                                order
+                                creation through API</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/production.avif" alt="" style="width: 90%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="crm" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise CRM</h1>
+                <p class="padding-class">Mobitrix Enterprise offers dynamic functionalities to generate and process
+                    business orders on
+                    the
+                    fly. Our Order Processing Software provides different types of sale order processing
+                    like
+                    sale
+                    orders from Point-Of-Sale, distributors, retailers or as Purchase Orders for stock refilling
+                    or
+                    as
+                    Job Orders for production planning and manufacturing</p>
+            </div>
+        </div>
+
+        <!-- <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/inventory.png" alt="" style="width: 70%;" />
+            </div>
+        </div> -->
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Bulk sale
+                                order
+                                creation through Excel</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>B2C sale
+                                order
+                                creation through API</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/crm.avif" alt="" style="width: 90%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="report" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise Report Module</h1>
+                <p class="padding-class">Mobitrix Enterprise offers dynamic functionalities to generate and process
+                    business orders on
+                    the
+                    fly. Our Order Processing Software provides different types of sale order processing
+                    like
+                    sale
+                    orders from Point-Of-Sale, distributors, retailers or as Purchase Orders for stock refilling
+                    or
+                    as
+                    Job Orders for production planning and manufacturing</p>
+            </div>
+        </div>
+
+        <!-- <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/inventory.png" alt="" style="width: 70%;" />
+            </div>
+        </div> -->
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Bulk sale
+                                order
+                                creation through Excel</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>B2C sale
+                                order
+                                creation through API</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/business-report.jpg" alt="" style="width: 90%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <section id="shipping" style="min-width: 100%;">
+        <div class="container--xxl text-center pt-md-4">
+            <div class="col-md-8 margin_class">
+                <h1 class="key-feature-main-subheading">MOBITRIX Enterprise Shipping Manager Module</h1>
+                <p class="padding-class">Mobitrix Enterprise offers dynamic functionalities to generate and process
+                    business orders on
+                    the
+                    fly. Our Order Processing Software provides different types of sale order processing
+                    like
+                    sale
+                    orders from Point-Of-Sale, distributors, retailers or as Purchase Orders for stock refilling
+                    or
+                    as
+                    Job Orders for production planning and manufacturing</p>
+            </div>
+        </div>
+
+        <!-- <div class="container--xxl">
+            <div class="col-md-12" style="text-align: center;">
+                <img src="../../../../assets/images/inventory.png" alt="" style="width: 70%;" />
+            </div>
+        </div> -->
+
+        <div class="container--xxl py-4">
+            <div class="row align-items-start margin">
+                <div class="col-lg-6">
+                    <div class="col-lg-12">
+                        <h3 class="key-feature-content-subheading ps-4">Key features</h3>
+                    </div>
+                    <div>
+                        <ul class="feature_class fa-ul">
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Bulk sale
+                                order
+                                creation through Excel</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>B2C sale
+                                order
+                                creation through API</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale Order
+                                creation through purchase orders from retail stores/POS/branches</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Purchase
+                                order
+                                creation through sale orders for stock refilling</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Job order
+                                creation
+                                through sale orders for production planning</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                creation using advanced filters like recently ordered items, new introduced
+                                items, items ordered by other customers in the same area etc.</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Sale order
+                                amendment history</li>
+                            <li><span class="fa-li"><i class="fa fa-diamond diamond_style"></i></span>Multi-level
+                                approval system for sale order validation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center d-flex justify-content-center position-relative d-none d-lg-block">
+                    <img src="../../../../assets/images/production.avif" alt="" style="width: 90%;" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="end-line"></div>
+
+    <!--  -->
+    <section id="contactus" class="py-3">
+        <div class="container-xxl">
+            <div>
+                <p class="section_heading">Contact US</p>
+                <span class="heading-line mb-2 mb-lg-4"></span>
+            </div>
+            <div class="row" style="margin-left: 12px;">
+                <div class="col-sm-3">
+                    <div class="footer-wrap">
+                        <div class="footer-icon">
+                            <i class="fa fa-map-marker" aria-hidden="true"></i>
+                        </div>
+                        <h3>Our Address</h3>
+                        Bhagabanpur Industrial Estate, Bhagabanpur, Kaling Vihar, Bhubaneswar - 751019, Odisha,
+                        India.
+                    </div>
+
+                    <div class="footer-wrap">
+                        <div class="footer-icon">
+                            <i class="fa fa-phone"></i>
+                        </div>
+                        <h3>Call US</h3>
+                        <h6>+91 9999999999</h6>
+                        <h6>+91 8888888888</h6>
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="form">
+                        <p class="form-title">Request Free Quote</p>
+                        <form>
+                            <div class="form-margin">
+                                <input class="form-control form_field" type="text" placeholder="Name*" required>
+                            </div>
+
+                            <div class="form-margin">
+                                <input class="form-control form_field" type="number" placeholder="Phone Number*"
+                                    required>
+                            </div>
+
+                            <div class="form-margin">
+                                <input class="form-control form_field" type="email" placeholder="Email Id*" required>
+                            </div>
+
+                            <div class="form-margin">
+                                <textarea class="form-control form-field-message"
+                                    placeholder="Write your message here*"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary button_Style">SUBMIT</button>
+
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-sm-3">
+                    <div class="footer-wrap">
+                        <div class="footer-icon">
+                            <i class="fa fa-envelope"></i>
+                        </div>
+                        <h3>Email Us</h3>
+                        sales@mobitrix.in
+                        info@mobitrix.in
+                        support@mobitrixerp.net
+                    </div>
+
+                    <div class="footer-wrap">
+                        <div class="footer-icon">
+                            <i class="fa fa-thumbs-up"></i>
+                        </div>
+                        <h3>Get in Touch</h3>
+                        <div class="icons">
+                            <ul>
+                                <li style="font-size: 2rem;">
+                                    <i class="fa fa-facebook"></i>
+                                </li>
+                                <li style="font-size: 2rem;">
+                                    <i class="fa fa-linkedin"></i>
+                                </li>
+                                <li style="font-size: 2rem;">
+                                    <i class="fa fa-youtube"></i>
+                                </li>
+                                <li style="font-size: 2rem;">
+                                    <i class="fa fa-instagram"></i>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer-section" style="margin-top: 2%;">
+        <div>
+            <div style="text-align: center;">
+                <a class="a_policy" [routerLink]="['/privacy-policy']">Privacy Policy</a>
+            </div>
+
+            <div>
+                <p style="margin: 0;">Copyright © 2023 Mobitrix Enterprise Pvt. Ltd</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="back-top" style="display: block;">
+        <a class="img-circle" href="/old">
+            <i class="fa fa-angle-up" aria-hidden="true"></i>
+        </a>
+    </div>
+</body>
+
+</html>
+
+<!-- <section style="height: 90%;">
+        <div>
+            <div>
+                <h4>We are coming soon!</h4>
+            </div>
+        </div>
+    </section> -->

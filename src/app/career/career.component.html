@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" style="height:100%;">
+
+<head id="hea">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <div *ngIf="!apply">
+    <!--  style="background-color: #d0ede4;" color applied on below div -->
+    <div>
+      <section class="hero-section">
+        <div class="row">
+          <div class="col-md-6 col-sm-12 col-12">
+            <h1>Career at Mobitrix Private Limited</h1>
+            <!-- <p>Manage your processes more efficiently with all-in-one software.</p> -->
+            <!-- <a href="#cta" class="cta-btn">Request a Demo</a> -->
+            <p style="text-align: justify;"> At our company, we believe in building not just products, but people too. We're always looking for passionate, innovative minds to join our growing team.
+              Whether you're a developer, designer, project manager, or support specialist, we offer a dynamic and inclusive work environment where your ideas matter.
+              Join us to work on exciting projects, learn from industry leaders, and grow your career in a place that values curiosity, creativity, and collaboration.</p>
+        
+          </div>
+          <div class="col-md-6 col-sm-12 col-12">
+            <img src="../../../../assets/images/career.jpg" alt="" style="width: 70%; height: 90%;" />
+          </div>
+        </div>
+
+      </section>
+    </div>
+    <!-- <div>
+    <div class="row">
+      <div>
+
+      </div>
+
+    </div>
+  </div> -->
+    <div style="text-align: center;">
+      <h3>Current Openings</h3>
+    </div>
+    <div class="content_details" *ngFor="let job of jobs">
+      <div>
+      <b>{{ job.role }}</b>
+      <div> <i class="fa fa-map-marker" aria-hidden="true"style="margin-right: 10px;"></i>{{job.location}}
+      </div>
+      <div> <i class="fa fa-briefcase" aria-hidden="true" style="margin-right: 10px;"></i>{{job.department}}
+      </div>
+      </div>
+      <div>
+      <button (click)="getJobDetails(job)" style="margin-top: 10px;">
+        View Job
+      </button>
+      </div>
+    </div>
+      <div class="table-section">
+        <div style="overflow-x: auto;">
+          <table cellpadding="10" cellspacing="0">
+            <thead>
+              <tr>
+                <th>Role</th>
+                <th>Location</th>
+                <th>Department</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let job of jobs">
+                <td>{{ job.role }}</td>
+                <td>{{ job.location }}</td>
+                <td>{{ job.department }}</td>
+                <td>
+                  <button (click)="getJobDetails(job)">
+                    View Job
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+    </div>
+  </div>
+  <div *ngIf="apply">
+    <div class="less_then_symbol" (click)="viewalljobs()">
+      < <p style="padding-left:10px; text-decoration: underline;">View All Jobs</p>
+    </div>
+    <!-- <div style="margin-left: 25%;margin-right: 25%;"> -->
+    <div class="row">
+      <div class="col-md-6 col-sm-12 col-12 px-5">
+        <h6 class="heading" style="font-size: 30px;">{{openingJob}}</h6>
+        <div> <i class="fa fa-map-marker" aria-hidden="true" style="margin-right: 10px;"></i>{{openingJobLocation}}
+        </div>
+
+        <h6 class="heading" style="font-size: 20px;">Job Description</h6>
+        <ul *ngFor="let jobDescription of openingJobDescription">
+          <li class="line_height">{{jobDescription}}</li>
+        </ul>
+        <h6 class="heading" style="font-size: 20px;">Job Requirement</h6>
+        <p>{{openingJobRequirement}} </p>
+      </div>
+      <div class="col-md-6 col-sm-12 col-12">
+        <div class="form">
+          <p class="form-title">Apply For This Job</p>
+          <form class="form" [formGroup]="createSetUpForm" (ngSubmit)="onSubmitClick()">
+            <div class="form-margin ">
+              Name
+              <input class="form-control form_field" type="text" placeholder="Enter Name*" formControlName="name"
+                required>
+            </div>
+
+            <div class="form-margin">
+              Contact Number
+              <input class="form-control form_field" type="number" placeholder="Enter Contact Number*"
+                formControlName="phone" required>
+            </div>
+
+            <div class="form-margin">
+              Email
+              <input class="form-control form_field" type="email" placeholder="Enter Email Id*" formControlName="email"
+                required>
+            </div>
+
+            <div class="form-margin">
+              Position
+              <input class="form-control form_field" type="text" placeholder="Job Role*" formControlName="position"
+                value="openingJob" readonly>
+            </div>
+
+            <div class="form-margin">
+              Experience(In Year)
+              <select class="form-control form_field" formControlName="experience">
+                <option value="" disabled selected hidden>Choose Experience</option>
+                <option *ngFor="let element of experience" [value]="element">{{element}}</option>
+              </select>
+            </div>
+            <div class="form-margin">
+              Upload CV
+              <input #fileInput class="form-control form_field" type="file" (change)="onFileSelected($event)" placeholder="Choose File" />
+            </div>
+            <button type="submit" class="btn btn-primary button_Style" style="width: 100%;">SUBMIT</button>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>

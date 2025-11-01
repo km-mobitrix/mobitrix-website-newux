@@ -1,0 +1,230 @@
+.section_heading {
+    font-family: var(--FontFamilyPoppins);
+    font-size: 1.9rem;
+    font-weight: 500;
+    color: #31334d;
+    text-align: center;
+    /* background-image: url('/assets/images/contactus.webp'); */
+}
+
+.heading-line {
+    background: #1b30a3;
+    margin: 0 auto;
+    width: 50px;
+    height: 1px;
+    display: flex;
+    margin-top: 0.5rem;
+    border-radius: 35px;
+    box-shadow: 0px 3px 5px 0px rgb(0 0 0 / 22%);
+    margin-bottom: 2rem;
+
+}
+
+.footer-wrap {
+    background: #EFEFEF;
+    padding: 0 20px 20px 20px;
+    text-align: center;
+    margin-top: 40px;
+    word-wrap: break-word;
+    height: 45%;
+}
+
+.footer-wrap .footer-icon {
+    background: #0dcaf0;
+    display: inline-block;
+    width: 70px;
+    height: 70px;
+    font-size: 24px;
+    line-height: 70px;
+    border: 2px solid #FFF;
+    color: #FFF;
+    margin-top: -35px;
+    margin-bottom: 15px;
+    border-radius: 50%;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+}
+
+.footer-wrap h3 {
+    font-size: 16px;
+    color: #323232;
+    font-family: "Ubuntu", sans-serif;
+}
+
+.form {
+    padding: 15px 30px;
+    background: #efefef;
+    border-radius: 14px;
+    margin-top: 40px;
+    height: 100%;
+}
+
+.form-title {
+    text-transform: uppercase;
+    text-align: center;
+    color: #000;
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom: 7px;
+}
+
+.form_field {
+    height: 40px;
+    color: #2a0a83;
+    background-color: #efefef;
+    background-image: none;
+    border: 1px solid #0092cc8c;
+}
+
+.form-control {
+    background-color: #dee2e6;
+}
+
+.form-margin {
+    margin-bottom: 15px;
+}
+
+.button_Style {
+    display: block;
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.icons {
+    margin: 0;
+}
+
+.icons ul {
+    margin: 0;
+    padding: 0;
+}
+
+.icons ul li {
+    display: inline-block;
+    padding: 0 18px 0 0;
+}
+
+.icons ul li:hover {
+    color: #3313be;
+}
+
+.footer-wrap h6 {
+    color: #3313be;
+}
+
+.footer-wrap h6:hover {
+    color: black;
+}
+
+.sub_heading {
+    text-align: center;
+    margin-left: 25%;
+    margin-right: 25%;
+    font-size: 20px;
+}
+
+@media (max-width: 500px) {
+    .form-margin {
+        margin-bottom: 5px;
+    }
+
+    .sub_heading {
+        margin-left: 0%;
+        margin-right: 0%;
+    }
+
+    .footer-wrap {
+        height: 42%;
+    }
+
+    .form {
+        height: 90%;
+    }
+}
+
+/* Footer Section */
+
+.footer-section {
+    color: #060505;
+    font-weight: 300;
+    display: flex;
+    background-color: #c6c4c9;
+    justify-content: center;
+    align-items: center;
+    height: 10%;
+}
+
+.a_policy {
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+}
+
+.mobitrix-banner {
+    background: url('/assets/images/contactus.webp');
+    background-size: cover;
+}
+
+.mobitrix-banner-title {
+    font-size: 2rem;
+    font-weight: var(--FontWeight700);
+    color: white;
+    text-transform: uppercase;
+    text-align: inherit;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+
+
+.image-container {
+    position: relative;
+    width: 100%;
+    max-height: 400px;
+    overflow: hidden;
+}
+
+.background-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.overlay-text {
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    /* text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    background-color: rgba(0, 0, 0, 0.4); /* optional, for better contrast 
+    padding: 20px; */
+    border-radius: 8px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+.image_text{
+    margin-left: 15%;
+    font-size: 20px;
+}
+@media (max-width: 1115px) {
+    /* .image-container {
+        max-height: 600px;
+    } */
+    .image_text{
+        margin-left: 15%;
+        font-size: 16px;
+    }
+    .overlay-text {
+        transform: translate(-20%, -20%);
+    }
+}
