@@ -94,6 +94,15 @@ export class NewindexComponent implements OnInit {
   toggleMenu() {
     this.menuOpen = !this.menuOpen;
   }
+  
+  setActiveModuleTab(tab: string) {
+    this.activeModuleTab = tab;
+  }
+  
+  get currentModules() {
+    return this.modulesByCategory[this.activeModuleTab];
+  }
+  
   toggleReadMore(event: Event) {
     event.preventDefault(); // To prevent default anchor jump
     this.isReadmore = !this.isReadmore;
