@@ -37,6 +37,7 @@ import { APIFactoryEndPoints } from './common/APIFactoryEndPoints';
     CareerComponent,
     PartnerWithUsComponent,
     AboutUsComponent,
+    ProductsComponent,
     LoaderComponent
     
   ],
