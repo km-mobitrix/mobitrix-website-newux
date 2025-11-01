@@ -122,8 +122,8 @@
 .heading-line {
   width: 80px;
   height: 4px;
-  background: linear-gradient(90deg, var(--primary-blue) 0%, var(--accent-orange) 100%);
-  margin: 0 auto 4rem;
+  background: var(--primary-blue);
+  margin: 0 auto 3rem;
   border-radius: 2px;
   display: block;
 }
