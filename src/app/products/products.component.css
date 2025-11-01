@@ -145,15 +145,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--primary-blue), var(--light-blue));
+  background: var(--primary-blue);
   color: var(--white);
   border-radius: 50%;
   font-size: 12px;
-  transition: all 0.3s ease;
+  transition: all 0.2s ease;
 }
 
 .feature-header.active .feature-icon {
-  background: linear-gradient(135deg, var(--accent-orange), #ff8659);
+  background: var(--accent-orange);
 }
 
 .feature-title {
