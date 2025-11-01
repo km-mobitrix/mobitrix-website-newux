@@ -1,1134 +1,545 @@
-<!DOCTYPE html>
-<html lang="en" style="height: 100%;">
+<!-- Modern Homepage - Complete Rebuild -->
 
-<head id="hea">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
+<!-- Hero Section -->
+<section class="modern-hero">
+  <div class="hero-container">
+    <div class="hero-content-wrapper">
+      <div class="hero-text-section">
+        <div class="hero-badge">Enterprise ERP Solution</div>
+        <h1 class="hero-title">
+          <span class="hero-title-main">Empowering Businesses</span>
+          <span class="hero-title-highlight">to Grow</span>
+        </h1>
+        <p class="hero-description">
+          Transform your operations with our comprehensive ERP software. Designed for companies at every stage of growth, with an intuitive interface that your team will love.
+        </p>
+        
+        <div class="hero-features">
+          <div class="hero-feature-item">
+            <i class="fa fa-check-circle"></i>
+            <span>Cloud-Based Solution</span>
+          </div>
+          <div class="hero-feature-item">
+            <i class="fa fa-check-circle"></i>
+            <span>Real-Time Analytics</span>
+          </div>
+          <div class="hero-feature-item">
+            <i class="fa fa-check-circle"></i>
+            <span>99.9% Uptime</span>
+          </div>
+        </div>
+        
+        <div class="hero-cta-buttons">
+          <a href="#contact" class="btn-primary">Start Free Trial</a>
+          <a href="#modules" class="btn-secondary">Watch Demo</a>
+        </div>
+      </div>
+      
+      <div class="hero-image-section">
+        <img src="assets/images/aboutUs.avif" alt="ERP Dashboard" class="hero-image">
+        <div class="hero-status-badge">
+          <i class="fa fa-check-circle"></i>
+          <div>
+            <strong>System Status</strong>
+            <span>All Systems Operational</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<body>
-    <!-- <nav class="navbar">
-        <div class="logo">
-            <img src="../assets/images/mobitrix.png" alt="Logo" />
+<!-- Stats Section -->
+<section class="stats-section">
+  <div class="stats-container">
+    <div class="stat-item">
+      <div class="stat-number">500+</div>
+      <div class="stat-label">Active Clients</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-number">12+</div>
+      <div class="stat-label">Modules</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-number">24/7</div>
+      <div class="stat-label">Support</div>
+    </div>
+  </div>
+</section>
+
+<!-- Mobitrix Advantage Section -->
+<section class="advantage-section">
+  <div class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">The Mobitrix Advantage</h2>
+      <p class="section-subtitle">Discover why leading businesses choose Mobitrix for their enterprise operations</p>
+    </div>
+    
+    <div class="advantage-grid">
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-expand"></i>
         </div>
-        <div class="menu-toggle" (click)="toggleMenu()">
-            &#9776;
-           
+        <h3 class="advantage-title">Scalability</h3>
+        <p class="advantage-description">Easily adapt to growing business needs, with a flexible and modular architecture that supports expansion and customization.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-shield"></i>
         </div>
-        <ul [class.active]="menuOpen" class="nav-links">
-            <li><a class="anchor_color" href="#home">Home</a></li>
-            <li><a class="anchor_color" href="#about">Pricing</a></li>
-            <li><a class="anchor_color" href="#about">About us</a></li>
-            <li><a class="anchor_color" href="#about">Partner with us</a></li>
-            <li><a class="anchor_color" href="#contact">Career</a></li>
-            <li><a class="anchor_color" href="#contact">Services</a></li>
-            <li><a class="anchor_color" href="#contact">Contact us</a></li>
+        <h3 class="advantage-title">Security</h3>
+        <p class="advantage-description">Robust security measures ensure the integrity and confidentiality of your business data.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-users"></i>
+        </div>
+        <h3 class="advantage-title">User-Centric Design</h3>
+        <p class="advantage-description">Intuitive interface and user-friendly features make it easy for employees to navigate and utilize the system.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-magic"></i>
+        </div>
+        <h3 class="advantage-title">Automation</h3>
+        <p class="advantage-description">Automate routine tasks, reduce manual errors, and increase productivity.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-plug"></i>
+        </div>
+        <h3 class="advantage-title">Integration</h3>
+        <p class="advantage-description">Seamlessly integrate with existing systems, ensuring a unified view of business operations.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-cloud"></i>
+        </div>
+        <h3 class="advantage-title">Cloud Data Management</h3>
+        <p class="advantage-description">Cloud data storage, ensure data safety, and enable real-time access.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-comments"></i>
+        </div>
+        <h3 class="advantage-title">Collaboration</h3>
+        <p class="advantage-description">Facilitate cross-functional collaboration, improve communication, and enhance teamwork.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-lightbulb-o"></i>
+        </div>
+        <h3 class="advantage-title">Decision Support</h3>
+        <p class="advantage-description">Provide actionable insights, enabling informed decision-making and strategic planning.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-check-square-o"></i>
+        </div>
+        <h3 class="advantage-title">Compliance</h3>
+        <p class="advantage-description">Ensure regulatory compliance, reduce risks, and maintain audit trails.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-cogs"></i>
+        </div>
+        <h3 class="advantage-title">Customization</h3>
+        <p class="advantage-description">Tailor the system to meet specific business needs, with flexibility and scalability.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-line-chart"></i>
+        </div>
+        <h3 class="advantage-title">Better Resource Utilization</h3>
+        <p class="advantage-description">Optimize resources, reduce waste, and improve cost management.</p>
+      </div>
+      
+      <div class="advantage-card">
+        <div class="advantage-icon">
+          <i class="fa fa-trophy"></i>
+        </div>
+        <h3 class="advantage-title">Competitive Advantage</h3>
+        <p class="advantage-description">Stay ahead of the competition, with a robust and scalable ERP system.</p>
+      </div>
+    </div>
+    
+    <div class="section-cta">
+      <a href="/products" class="btn-secondary">Explore All Features</a>
+    </div>
+  </div>
+</section>
+
+<!-- Powerful Modules Section -->
+<section class="modules-section-modern" id="modules">
+  <div class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Powerful Modules</h2>
+      <p class="section-subtitle">Comprehensive suite of integrated modules to manage every aspect of your business</p>
+    </div>
+    
+    <div class="modules-tabs">
+      <button 
+        class="tab-button" 
+        [class.active]="activeModuleTab === 'all'"
+        (click)="setActiveModuleTab('all')">
+        All Modules
+      </button>
+      <button 
+        class="tab-button" 
+        [class.active]="activeModuleTab === 'operations'"
+        (click)="setActiveModuleTab('operations')">
+        Operations
+      </button>
+      <button 
+        class="tab-button" 
+        [class.active]="activeModuleTab === 'finance'"
+        (click)="setActiveModuleTab('finance')">
+        Finance
+      </button>
+      <button 
+        class="tab-button" 
+        [class.active]="activeModuleTab === 'management'"
+        (click)="setActiveModuleTab('management')">
+        Management
+      </button>
+    </div>
+    
+    <div class="modules-grid-modern">
+      <div class="module-card-modern" *ngFor="let module of currentModules">
+        <h3 class="module-title-modern">{{ module.title }}</h3>
+        <ul class="module-features-list">
+          <li *ngFor="let feature of module.features">
+            <i class="fa fa-check"></i>
+            {{ feature }}
+          </li>
         </ul>
-    </nav> -->
-    <!-- <section class="mobitrix-banner position-relative overflow-hidden" style="height: 120%;">
-        <div class="container-xxl">
-            <div class="row m-0">
-                <div class="col-12 col-md-8 col-lg-6 col-xl-5 padding-top">
-                    <a href="#top"></a>
-                    <div class="col-lg-10">
-                        <h1 class="mobitrix-banner-title">MOBITRIX ENTERPRISE PRIVATE LTD</h1>
-                        <h2 class="mobitrix-banner-subtitle">MOBITRIX Software provides Solution for
-                            Inventory,Production and Order Management. It is and End-to-End fully customizable
-                            and
-                            scalable solution for all your business needs. It is available in on-line mode</h2>
-                        <div class="border div_style">
-                            <h5 class="my-3 px-3" style="color: gold; text-align: center;">Contact us for Demo</h5>
-                            <div>
-
-                                <form [formGroup]="createSetUpForm" (ngSubmit)="onSubmitClick()"
-                                    style="padding-left: 1rem; padding-right: 1rem;">
-                                    <div class="form-margin">
-                                        <input class="form-control form_field" type="text" placeholder="Name*"
-                                            formControlName="name" required>
-                                    </div>
-
-                                    <div class="row gx-1">
-                                        <div class="col-md-6 form-margin">
-                                            <input class="form-control form_field" type="number"
-                                                placeholder="Phone Number*" formControlName="phone" required>
-                                        </div>
-
-                                        <div class="col-md-6 form-margin">
-                                            <input class="form-control form_field" type="email" placeholder="Email Id*"
-                                                formControlName="email" required>
-                                        </div>
-                                    </div>
-
-                                    <div class="row gx-1">
-                                        <div class="form-margin col-md-6">
-                                            <input class="form-control form_field" type="text"
-                                                placeholder="Company Name*" formControlName="companyName" required>
-                                        </div>
-
-                                        <div class="col-md-6 form-margin">
-                                            <select class="form-control input-field form-select"
-                                                formControlName="industryName">
-                                                <option value="" disabled selected hidden>Industry</option>
-                                                <option *ngFor="let industryNames of industries"
-                                                    [value]="industryNames">
-                                                    {{industryNames}}
-                                                </option>
-                                            </select>
-                                        </div>
-                                    </div>
-
-                                    <div class="row gx-1">
-
-                                        <div class="col-md-6 form-margin">
-                                            <select class="form-control input-field form-select"
-                                                formControlName="companyType">
-                                                <option value="" disabled selected hidden>Company Type</option>
-                                                <option *ngFor="let companyTypes of types" value="{{ companyTypes }}">
-                                                    {{ companyTypes }}
-                                                </option>
-                                            </select>
-
-
-                                        </div>
-
-                                        <div class="col-md-6 form-margin">
-                                            <select class="form-control input-field form-select"
-                                                formControlName="moduleName">
-                                                <option value="" disabled selected hidden>Module</option>
-                                                <option *ngFor="let moduleNames of modules" value="{{ moduleNames }}">
-                                                    {{ moduleNames }}
-                                                </option>
-                                            </select>
-                                        </div>
-
-                                    </div>
-
-                                    <div class="form-margin">
-                                        <textarea class="form-control form-field-message"
-                                            placeholder="Write your message here*" formControlName="message"></textarea>
-                                    </div>
-
-                                    <button type="submit" class="btn btn-primary button_Style1">SUBMIT</button>
-
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section class="hero-section">
-        <div class="hero-content">
-            <div class="row">
-                <div class="hero-text">
-                    <h1>Advanced ERP Software to Drive Your Business Forward</h1>
-                    <p>This highly adaptable cloud-based ERP Software delivers a comprehensive range of functionalities across business processes, encompassing order, financial accounting, sales, purchasing, inventory management, CRM, HR, security, production, and quality control.</p>
-                    <p>In addition to core Mobitrix ERP modules, we provide integrated modules like Email, CCAvenue, Paytm, Google Map, Okta, and more—making it an ideal choice as a cloud-based ERP software in India.</p>
-                    <a href="#contact" class="cta-btn">Request a Demo</a>
-                </div>
-                <div class="hero-image-wrapper">
-                    <img src="../../../../assets/images/iphones.png" alt="Mobitrix ERP Software" />
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mobitrix-features">
-        <div>
-            <h5 class="mobitrix-section-heading">Key Features</h5>
-            <span class="heading-line"></span>
-        </div>
-
-        <div class="sub-feature-box-wrap">
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Robust, Scalable and Flexible Mobitrix Software Solution</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Manage Multiple Stores, Warehouses, Point of Sales with MOBITRIX</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Available both in Browser and Desktop Mode</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Streamline all your business operations</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Efficiently track stock levels and improve product handling with inventory management tools</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Cost Management of MTO, Raw/Semi-Finished and Finished Goods</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Online Cloud Based Software for Real-time Information Access</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Website Integration for B2C Customers</div>
-                </div>
-            </div>
-            
-            <div class="sub-feature-box-block">
-                <div class="sub-feature-box">
-                    <div class="sub-feature-box-media-wrap">
-                        <span class="sub-feature-box-media-object">
-                            <i class="fa fa-check text-white"></i>
-                        </span>
-                    </div>
-                    <div class="sub-feature-box-title">Website Integration for B2B Customers</div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="modules-section">
-        <div>
-            <h5 class="mobitrix-section-heading">Our Modules</h5>
-            <span class="heading-line"></span>
-        </div>
-        <div class="modules-grid">
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('inventory')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/inventoryb.svg" alt=""
-                                style="width: 3rem; margin-left: 0.8rem; margin-bottom: 0,2rem;" />
-                        </span>
-                        <p class="microvertical-title">Inventory</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('order')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/ordermanagementb.svg" alt=""
-                                style="margin-bottom: 0.2rem; width: 3.7rem; margin-left: 0.1rem;" />
-                        </span>
-                        <p class="microvertical-title">Order Management</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('production')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/production.svg" alt=""
-                                style="width: 3.4rem; margin-left: 0.4rem; margin-bottom: 0.5rem;" />
-                        </span>
-                        <p class="microvertical-title">Production</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('b2b')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/b2b.svg" alt=""
-                                style="width: 3.5rem; margin-left: 0.4rem;" />
-                        </span>
-                        <p class="microvertical-title">B2B</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('b2c')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <!-- <img src="../../../../assets/images/b2c.svg" alt="" /> -->
-                        </span>
-                        <p class="microvertical-title">B2C</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('pos')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/pos.svg" alt=""
-                                style="width: 3.7rem; margin-left: 0.3rem; margin-bottom: 0.1rem;" />
-                        </span>
-                        <p class="microvertical-title">POS</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('warehouse')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/warehouse.png" alt=""
-                                style="width: 3rem; margin-bottom: 0.3rem;" /> <!-- margin-left: 0.6rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Warehouse Management</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('store')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/shop-management.webp" alt=""
-                                style="width: 3rem; margin-bottom: 0.3rem;" />   <!-- margin-left: 0.6rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Store Management</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('crm')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/crm.svg" alt=""
-                                style="width: 3.7rem; margin-bottom: 0.4rem; margin-left: 0.2rem" />
-                        </span>
-                        <p class="microvertical-title">CRM</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('report')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/reports.svg" alt=""
-                                style="width: 2.2rem; margin-bottom: 0.2rem;" />  <!-- margin-left: 1rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Reports</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('shipping')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/shippingmanager.svg" alt=""
-                                style="width: 3.8rem; margin-top: 0.3rem;" />
-                        </span>
-                        <p class="microvertical-title">Shipping Management</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('hr')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/shippingmanager.svg" alt=""
-                                style="width: 3.8rem; margin-top: 0.3rem;" />
-                        </span>
-                        <p class="microvertical-title">HR Management</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('sale')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/saleb.svg" alt=""
-                                style="width: 2.8rem;margin-top: 0.1rem;" /> <!-- margin-left: 0.6rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Sales</p>
-                    </div>
-                </div>
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('purchase')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/purchaseb.svg" alt=""
-                                style="width: 2.8rem;margin-bottom: 0.8rem;" />  <!-- margin-left: 0.6rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Purchase</p>
-                    </div>
-                </div>
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('account')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/accountb.svg" alt=""
-                                style="width: 2.8rem;margin-top: 0.1rem;" />   <!-- margin-left: 0.6rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Account</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('security')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/securitysetup.svg" alt=""
-                                style="width: 3.8rem; margin-bottom: 0.4rem;" />
-                        </span>
-                        <p class="microvertical-title">Security Management</p>
-                    </div>
-                </div>
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('resourceControl')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/resourcecontrolsetupb.svg" alt=""
-                                style="width: 3.8rem; margin-bottom: 0.4rem; margin-left: 0.2rem;" />
-                        </span>
-                        <p class="microvertical-title">Resource Control</p>
-                    </div>
-                </div>
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('gst')" style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/gstw.svg" alt=""
-                                style="width: 3.8rem; margin-top: 0.1rem; margin-left: 0.2rem; margin-bottom: 0.3rem" />
-                        </span>
-                        <p class="microvertical-title">GST</p>
-                    </div>
-                </div>
-
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('communication')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/communication.svg" alt=""
-                                style="width: 2.8rem; margin-bottom: 0.6rem; " /> <!-- margin-left: 0.6rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Communication</p>
-                    </div>
-                </div>
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('web-commerce')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/webcommerce.svg" alt=""
-                                style="width: 3rem; margin-bottom: 0.6rem;" /> <!-- margin-left: 0.5rem" used before -->
-                        </span>
-                        <p class="microvertical-title">Web-Commerce</p>
-                    </div>
-                </div>
-                <div class="col-4 col-md-4 col-lg-3 col-xl-2" (click)="onTypeClick('digiboard')"
-                    style="cursor: pointer;">
-                    <div class="col-lg-12 microvertical-box" style="box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.07);">
-                        <span class="item_icon">
-                            <img src="../../../../assets/images/digiboard.svg" alt=""
-                                style="width: 4rem; margin-left: 0.2rem" />
-                        </span>
-                        <p class="microvertical-title">Digiboard</p>
-                    </div>
-                </div>
-            </div>
-    </section>
-
-    <!-- <section class="py-3">
-        <div class="container-xxl">
-            <div>
-                <p class="section_heading">Contact US</p>
-                <span class="heading-line mb-2 mb-lg-4"></span>
-            </div>
-            <div class="row" style="margin-left: 12px;">
-                <div class="col-sm-3">
-                    <div class="footer-wrap">
-                        <div class="footer-icon">
-                            <i class="fa fa-map-marker" aria-hidden="true"></i>
-                        </div>
-                        <h3>Our Address</h3>
-                        Bhagabanpur Industrial Estate, Bhagabanpur, Kaling Vihar, Bhubaneswar - 751019, Odisha,
-                        India.
-                    </div>
-
-                    <div class="footer-wrap">
-                        <div class="footer-icon">
-                            <i class="fa fa-phone"></i>
-                        </div>
-                        <h3>Call US</h3>
-                        <h6>+91 9999999999</h6>
-                        <h6>+91 8888888888</h6>
-                    </div>
-                </div>
-                <div class="col-sm-6">
-                    <div class="form">
-                        <p class="form-title">Request Free Quote</p>
-                        <form>
-                            <div class="form-margin">
-                                <input class="form-control form_field" type="text" placeholder="Name*" required>
-                            </div>
-
-                            <div class="form-margin">
-                                <input class="form-control form_field" type="number" placeholder="Phone Number*"
-                                    required>
-                            </div>
-
-                            <div class="form-margin">
-                                <input class="form-control form_field" type="email" placeholder="Email Id*" required>
-                            </div>
-
-                            <div class="form-margin">
-                                <textarea class="form-control form-field-message"
-                                    placeholder="Write your message here*"></textarea>
-                            </div>
-
-                            <button type="submit" class="btn btn-primary button_Style">SUBMIT</button>
-
-                        </form>
-                    </div>
-                </div>
-
-                <div class="col-sm-3">
-                    <div class="footer-wrap">
-                        <div class="footer-icon">
-                            <i class="fa fa-envelope"></i>
-                        </div>
-                        <h3>Email Us</h3>
-                        sales@mobitrix.in
-                        info@mobitrix.in
-                        support@-mobitrixerp.net
-                    </div>
-
-                    <div class="footer-wrap">
-                        <div class="footer-icon">
-                            <i class="fa fa-thumbs-up"></i>
-                        </div>
-                        <h3>Get in Touch</h3>
-                        <div class="icons">
-                            <ul>
-                                <li style="font-size: 2rem;">
-                                    <i class="fa fa-facebook"></i>
-                                </li>
-                                <li style="font-size: 2rem;">
-                                    <i class="fa fa-linkedin"></i>
-                                </li>
-                                <li style="font-size: 2rem;">
-                                    <i class="fa fa-youtube"></i>
-                                </li>
-                                <li style="font-size: 2rem;">
-                                    <i class="fa fa-instagram"></i>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-    </section> -->
-
-    <!--  -->
-    <div id="inventory" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Inventory Management</b>
-                <p class="description_text">Inventory management is the process of overseeing and controlling a
-                    company's inventory,
-                    including ordering, storing, using, and selling goods.
-
-                    <!-- <span *ngIf="isReadmore">  It involves managing raw materials, components, and finished products, as well as the warehousing and processing of these items. 
-                    Effective inventory management aims to maintain the right balance between supply and demand, minimizing costs and maximizing efficiency.
-                    <h5>Key Aspects of Inventory Management </h5>
-                    <ul>
-                        <li> Reduced Costs</li>
-                        <li> Improved Efficiency</li>
-                        <li> OEnhanced Customer Satisfaction</li>
-                        <li>Inventory Control</li>
-                        <li> Optimized Cash Flow</li>
-                        <li> Better Supply Chain Management</li>
-                    </ul>
-                </span>
-                    
-                    <a href="#" (click)="toggleReadMore($event)" class="read-more">
-                      {{ isReadmore ? '- Read Less' : '+ Read More' }}
-                    </a> -->
-                </p>
-                <!-- <h3 class="key-feature-content-subheading">Key features</h3> -->
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It involves managing raw materials, components, and finished
-                            products</li>
-                        <li style="margin-bottom: 2%;"><span class="fa-li"><i
-                                    class="fa fa-diamond diamond_style"></i></span>Maintain the right balance between
-                            supply and demand</li>
-                        <li style="margin-bottom: 2%;"><span class="fa-li"><i
-                                    class="fa fa-diamond diamond_style"></i></span>warehousing and processing of raw
-                            material, finshed, semifinished, and packaging items</li>
-                        <li style="margin-bottom: 2%;"><span class="fa-li"><i
-                                    class="fa fa-diamond diamond_style"></i></span>Improved Efficiency</li>
-                        <li style="margin-bottom: 2%;"> It provide functionality to indent, issue, receive and transfer
-                            of product.</li>
-                        <li style="margin-bottom: 2%;"><span class="fa-li"><i
-                                    class="fa fa-diamond diamond_style"></i></span>Reduce operational costs by
-                            automating processes and reducing errors</li>
-                    </ul>
-                </div>
-            </div>
-            <!-- <div class="col-md-6 col-sm-12 col-12" style="align-self: flex-start;"> -->
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/Inventory1.png" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-    <!-- <div class="end-line"></div> -->
-    <div id="order" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/Order-Management-System.png" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Order Management(OMS)</b>
-                <p class="description_text">
-                    This module is designed to automate and streamline the entire order lifecycle, from order creation
-                    to delivery. After the order is placed by the customer, the respective orders will be processed
-                    through various stages such as receiving, processing,
-                    production and delivery.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It centralizes order-related information, and manages inventory
-                        </li>
-                        <li style="margin-bottom: 2%;">Captures and consolidates orders from multiple sales channels
-                            (e.g., website, and mobile app) into one system for streamlined receiving.</li>
-                        <li style="margin-bottom: 2%;">Provides real-time order tracking and customer service
-                            capabilities</li>
-                        <li style="margin-bottom: 2%;">Smart Delivery Management</li>
-                        <li style="margin-bottom: 2%;">Handles the receive return process by inspecting returned goods,
-                            restocking, issuing refunds or exchanges, and updating inventory accordingly</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="production" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Production Management Software</b>
-                <p class="description_text">The production module aims to manage the company’s production processes.
-                    This module allows user to optimize and automate various aspects of the manufacturing process, from
-                    planning and scheduling to tracking progress and managing resources.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It includes functions such as productivity analysis, quality
-                            control and cost calculation of different products</li>
-                        <li style="margin-bottom: 2%;"> functions such as productivity analysis and quality control</li>
-                        <li style="margin-bottom: 2%;"> It also focused on production losses and organizing the whole
-                            production
-                            process</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/production.avif" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-
-    <div id="b2b" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/b2bimage.jpg" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">B2B</b>
-                <p class="description_text">B2B management software encompasses a range of tools designed to help
-                    businesses manage their relationships with other businesses.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">B2B order management systems automate the end-to-end order process from vendor onboarding to
-                            fulfillment, improving accuracy and speed</li>                
-                        <li style="margin-bottom: 2%;">These systems streamline processes, improve efficiency, and facilitate collaboration between
-                            companies. </li>
-                        <li style="margin-bottom: 2%;">It encompassing areas like customer
-                                relationship management (CRM), order management, and supply chain management.</li>     
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div id="b2c" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">B2C Management Software</b>
-                <p class="description_text">B2C management software, specifically B2C CRM (Customer Relationship
-                    Management) systems, is designed to help businesses manage their interactions and relationships with individual consumers.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">These module focus on understanding consumer preferences, purchase history, and behavior to
-                            personalize interactions and improve customer experiences.</li>
-                        <li style="margin-bottom: 2%;">it also provide tools for managing sales processes, tracking leads, and executing targeted marketing
-                            campaigns</li>
-                            <li style="margin-bottom: 2%;">It also provide functionality for managing customer data, enhancing engagement, and supporting decision-making
-                                based on data-driven insights.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/b2c-ecom.png" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-    <div id="pos" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/billing.svg" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">POS</b>
-                <p class="description_text">A POS module is primarily designed for handling sales transactions.
-                </p>
-                <!-- When a
-                    customer makes a purchase, the POS system is used to select the product by scanning barcode or entering name of the product , apply any applicable discounts. -->
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It supports various payment methods such as cash, credit/debit
-                            card, UPI, or digital wallets</li>
-                        <li style="margin-bottom: 2%;">It generate a receipt for the customer once transaction completed
-                        </li>
-                        <li style="margin-bottom: 2%;"> This POS module is user-friendly and easy for even non-technical
-                            staff to use</li>
-                        <li style="margin-bottom: 2%;">It Provide function to manage POS bil</li>
-                        <li style="margin-bottom: 2%;">updates the inventory in real-time</li>
-                        <li style="margin-bottom: 2%;">streamlining sales processes, improving efficiency, and enhancing customer satisfaction</li>
-                        <li style="margin-bottom: 2%;">It provide functionality to sale coupon products as per validity</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="warehouse" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Warehouse Management Software</b>
-                <p class="description_text">Warehouse management module is designed to managing the day-to-day
-                    operations within a warehouse facility, including activities like receiving, storing, moving, transfering and shipping goods.
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It help businesses to optimize warehouse space, reduce labor costs, improve accuracy, and enhance
-                            overall supply chain performance.</li>
-                        <li style="margin-bottom: 2%;"> It encompasses all aspects of handling inventory, optimizing storage space, and ensuring efficient
-                            order fulfillment</li>
-                        <li style="margin-bottom: 2%;"> It provide functionality to track storage point of goods</li>
-                        <li style="margin-bottom: 2%;"> Essentially, it's about ensuring goods are in the right place at the right time, minimizing costs,
-                            and maximizing efficiency throughout the supply chain.</li>
-                        <li style="margin-bottom: 2%;">  It encompasses all aspects of handling inventory, optimizing storage space, and ensuring efficient order fulfillment.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/warehouseimage.jpg" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-    <div id="store" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/store-Management.jpg" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Store</b>
-                <p class="description_text">
-                    The Store Management module in an application plays a pivotal role in efficiently overseeing all
-                    aspects of a store's operations, such as handling employee
-                    issues, maintaining store appearance and staff attendance record.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;"> It acts as the digital backbone for managing the day-to-day activities required to keep a physical
-                            or online store running smoothly.</li>
-                            <li style="margin-bottom: 2%;"> Monitor daily attendance, shifts, and working hours of store employees.</li>
-                            <li style="margin-bottom: 2%;">Assign roles, manage schedules, and monitor staff performance</li> 
-                            <li style="margin-bottom: 2%;">Handle wholesale customers with special pricing and bulk order management.</li>
-                            <li style="margin-bottom: 2%;">Monitor store performance using store reporting</li> 
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="crm" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">CRM Management Software</b>
-                <p class="description_text">The CRM (Customer Relationship Management) module in an application is
-                    designed to help businesses manage interactions with current and potential customers.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;"> It often integrates with email, phone systems, and social media for seamless communication</li>
-                            <li style="margin-bottom: 2%;"> This module helps improve customer service, increase sales, and build lasting
-                                relationships.</li>
-                            <li style="margin-bottom: 2%;">It centralizes customer data, tracks communication history, manages leads and opportunities, and
-                                automates follow-ups</li> 
-                            <li style="margin-bottom: 2%;">It provide functionality to create and send customizable surveys to collect customer feedback.</li>
-                            <li style="margin-bottom: 2%;">Create, manage, and track promotional offers such as buy one get one, buy x get y free,etc. to help business.</li> 
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/CRMimage.jpg" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-    <div id="report" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/business-report.jpg" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Report</b>
-                <p class="description_text">The Report Module in an application is responsible for generating and
-                    managing analytical and operational reports.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;"> It allows users to Generate real-time reports across sales, inventory, finance, production, order, purchase, account, gst, etc.</li>
-                        <li style="margin-bottom: 2%;"> it enhances transparency and accountability by providing clear insights through dashboards,
-                            summaries, executive, reconcilation and scheduled reports.</li>
-                        <li style="margin-bottom: 2%;">Users can download detailed reports in various
-                            formats (PDF, Excel, charts).</li>
-                        <li style="margin-bottom: 2%;">Visual dashboards with charts and KPIs for quick analysis</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="shipping" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Shipping Management Software</b>
-                <p class="description_text">The Shipping Management module in an application streamlines the entire
-                    order fulfillment process, from packaging to delivery.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;"> For businesses, it improves logistics efficiency and customer satisfaction by minimizing
-                            delays and ensuring transparency</li>
-                        <li style="margin-bottom: 2%;">It handles shipment creation, carrier selection, tracking, and real-time status updates.</li>
-                        <li style="margin-bottom: 2%;">Generating shipping labels, calculate shipping costs</li>
-                        <li style="margin-bottom: 2%;">it provide route optimiser tool to find the most efficient delivery routes based on distance, traffic, and time.</li>
-                        <li style="margin-bottom: 2%;">Assigning Riders for delivering product</li>
-                        <li style="margin-bottom: 2%;">Tracking live location of Rider</li>
-                        <li style="margin-bottom: 2%;">This module integrates with inventory and order management systems to ensure accurate dispatch and timely delivery.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/shippingImage.jpg" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-    <div id="hr" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/HR-career.avif" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">HR Management</b>
-                <p class="description_text">
-                    The HR (Human Resources) Module in this application manages all employee-related operations,
-                    enhancing workforce efficiency and organizational productivity.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;"> It covers employee onboarding, attendance tracking, leave management, payroll processing, income
-                            taxes, loans,</li>
-                        <li style="margin-bottom: 2%;">Evalute performance of an Employee</li> 
-                        <li style="margin-bottom: 2%;">The module stores employee records securely</li>     
-                        <li style="margin-bottom: 2%;">reducing manual effort and administrative overhead</li>     
-                        <li style="margin-bottom: 2%;">Document management for contracts, ID proofs, and HR letters.</li>
-                        <li style="margin-bottom: 2%;"> Automated calculation of statutory deductions (PF, ESI, TDS, etc.)</li>
-                        <li style="margin-bottom: 2%;"> Exit management including resignations, clearances, and offboarding of an Employee</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="security" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Security</b>
-                <p class="description_text">The Security Module in an application is designed to manage and monitor the
-                    movement of people, vendor and materials at a secured location, such as a company campus or facility.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;"> It facilitates gate checking, ensuring that only authorized personnel enter the premises</li>
-                        <li style="margin-bottom: 2%;">Visitors are recorded with proper verification and purpose of visit</li> 
-                        <li style="margin-bottom: 2%;">Vendors and material entries are tracked to maintain transparency and prevent unauthorized access</li>     
-                        <li style="margin-bottom: 2%;">The system issues appointment, gate passes and captures photographs of visitors if needed,</li>     
-                        <li style="margin-bottom: 2%;">This module enhances safety, reduces manual errors, and ensures real-time monitoring for effective security control</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/securityimage.webp" alt="" style="width: 80%; height:100%" />
-            </div>
-        </div>
-    </div>
-    <div id="sale" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/salesContent.jpg" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Sale Management</b>
-                <p class="description_text">
-                    The Sales Module in this application is designed to manage and streamline the entire sales
-                    lifecycle, from lead generation to final invoicing.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">Integration with inventory and finance modules ensures accurate stock updates and revenue tracking</li>
-                        <li style="margin-bottom: 2%;">Generate different types of sale invoice such as, Bill of supply, invoice cum bill of supply, proforma invoice, etc. </li>
-                        <li style="margin-bottom: 2%;">Generate Credit note and Debit note</li>
-                        <li style="margin-bottom: 2%;">Create and manage quotations</li>
-                        <li style="margin-bottom: 2%;">The module also includes tools for managing pricing, discounts</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="communication" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Communication Management</b>
-                <p class="description_text">
-                    The Communication Module enables real-time interaction between customers and company representatives
-                    through a built-in chat interface by WhatsApp, email, SMS, FCM notifications, etc.     
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;"> It supports seamless two-way communication.</li>
-                        <li style="margin-bottom: 2%;"> allowing users to raise queries, provide feedback, or seek support</li>
-                        <li style="margin-bottom: 2%;">Escalation options to streamline support processes.</li>
-                        <li style="margin-bottom: 2%;">By fostering instant communication, it improves engagement, builds trust, and significantly enhances
-                            the overall user experience within the application</li>
-                        <li style="margin-bottom: 2%;">Ensuring enhanced customer satisfaction.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/communicationimage.jpg" alt="" style="width: 80%; height :75%" />
-            </div>
-        </div>
-    </div>
-    <div id="account" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/accountimage.jpg" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Account Management</b>
-                <p class="description_text">The accounts module will help to track the different transaction statements,
-                    including the P/L statement, trial balance, and balance sheet.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It manages the payments in terms of cash, bank, UPI, and gateway payments.</li>
-                        <li style="margin-bottom: 2%;">It handles activities such as invoicing, payment tracking, expense recording, ledger management, and balance sheet generation.</li>
-                        <li style="margin-bottom: 2%;">Ability to create different types of vouchers such as payment vouchers, receipt vouchers, journal vouchers, contra vouchers, and purchase/sales vouchers</li>
-                        <li style="margin-bottom: 2%;">Automate many accounting tasks, saving time and reducing the risk of error.</li>
-                        <li style="margin-bottom: 2%;">Simplifies payment confirmation and proper account crediting.</li>
-                        <li style="margin-bottom: 2%;">Real-time Ledger Updates.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="resourceControl" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Resource Control</b>
-                <p class="description_text">
-                    The Resource Control Module is designed to effectively manage and monitor all physical and digital
-                    resources within an organization.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">Handles agreements related to vendors or services, maintaining clear records for renewals and terms.</li>
-                        <li style="margin-bottom: 2%;">Tracks maintenance schedules for assets and equipment, ensuring timely servicing and
-                            reducing downtime.</li>
-                        <li style="margin-bottom: 2%;">Manages warranty information, including duration and coverage, to support efficient claims and repairs.</li>
-                        <li style="margin-bottom: 2%;">Oversees facility management by tracking usage, availability, and upkeep of physical spaces and utilities </li>
-                        <li style="margin-bottom: 2%;">Enhances operational efficiency, reduces costs, and ensures compliance with
-                            service-level agreements through centralized resource tracking and control.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/resourcecontrol.webp" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-    <div id="gst" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/gstimage.jpg" alt="" style="width: 80%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">GST</b>
-                <p class="description_text">The GST Module is designed to manage and automate all GST-related operations
-                    within the system.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">Facilitates seamless tax computation based on transaction types, item categories, and applicable GST rates (CGST, SGST, IGST).</li>
-                        <li style="margin-bottom: 2%;">It generate both taxable and exempted delivery challan</li>
-                        <li style="margin-bottom: 2%;">It generate both taxable and exempted receipt challan</li>
-                        <li style="margin-bottom: 2%;">Module includes a dashboard for real-time GST summaries and tax liabilities,
-                            making it easier for businesses or institutions to maintain transparency and accuracy in their
-                            taxation processes.</li>
-                        <li style="margin-bottom: 2%;"> It ensures compliance with the Goods and Services Tax regulations by handling tax calculations, and invoice generation</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="purchase" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Purchase</b>
-                <p class="description_text">The purchase module gives the options to create different types of purchase
-                    invoices like B2B, B2BUR, Bill of Supply, Import, CDNR, CDNUR, Advance Payment & Purchase Order.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It is essential for maintaining a transparent, organized, and efficient purchasing process
-                            within an organization</li> 
-                        <li style="margin-bottom: 2%;">It helps to create CDNR, CDNUR, advance payment, and bill of supply purchase amends as per the
-                            provisions and GST rules</li>
-                        <li style="margin-bottom: 2%;">Facilitates vendor management, purchase requisitions, order creation, approvals, and invoice
-                            processing</li> 
-                        <li style="margin-bottom: 2%;">By automating workflows and maintaining purchase records, it enhances operational
-                            efficiency.</li>  
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/purchaseImage.jpg" alt="" style="width: 80%;" />
-            </div>
-        </div>
-    </div>
-    <div id="web-commerce" class="each_section">
-        <div class="row reverse_image">
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/shopping-images.png" alt="" style="width: 80%; height: 70%;" />
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Web-Commerce</b>
-                <p class="description_text">The Web-Commerce module in this software enables seamless integration
-                    between an organization’s online store and its core business processes.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">It allows businesses to manage product catalogs, customer data, orders, payments, and inventory in
-                            real time, all from a unified platform.</li>
-                        <li style="margin-bottom: 2%;">This module enhances the e-commerce experience by automating workflows like order processing,
-                            shipping, and tracking.</li>
-                        <li style="margin-bottom: 2%;">It also supports multiple payment gateways, promotional discounts, and
-                            personalized customer experiences.</li>
-                        <li style="margin-bottom: 2%;">Businesses can achieve greater efficiency, reduce manual errors, and offer better customer service.</li>    
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="digiboard" class="each_section">
-        <div class="row">
-            <div class="col-md-6 col-sm-12 col-12">
-                <b class="content_heading">Digiboard</b>
-                <p class="description_text"> The Digiboard module enhance your ERP with dynamic digital signage. 
-                                             This helps in effectively managing and showcasing multimedia content (images, videos) for digital
-                                             signage or internal communication platforms.
-                </p>
-                <div>
-                    <ul>
-                        <li style="margin-bottom: 2%;">Seamlessly manage playlists, schedule content, and track screens directly within your familiar ERP
-                            environment.</li>
-                        <li style="margin-bottom: 2%;">It allows users to view and edit screen details for specific companies and locations</li>
-                        <li style="margin-bottom: 2%;">Digiboard transforms underutilized screens into powerful communication tools, boosting engagement
-                            and internal messaging.</li>
-                        <li style="margin-bottom: 2%;">Centralize content management, leveraging existing data for targeted displays.</li>    
-                        <li style="margin-bottom: 2%;">Monitor screen status and control remotely</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-6 col-sm-12 col-12">
-                <img src="../../../../assets/images/digiboards.png" alt="" style="width: 85%; height: 80%;" />
-            </div>
-        </div>
-    </div>
-    <div class="question_section" style="background-color: #eeeeee">
-        <div class="col-md-12 col-sm-12 col-12" style="padding-top: 4%;text-align: center;">
-            <b style="font-size: 28px;">Frequently Asked Questions</b>
-        </div>
-        <div class="question_list">
-            <div *ngFor="let key of objectArray">
-                <div class="question_row" (click)="showAnswer(key)">
-                    <b class="heading_question"> {{ key['questionname'] }}
-                    </b>
-                    <span *ngIf="!key['isexpanded']" class="default_arrow">&#9660;</span>
-                    <span *ngIf="key['isexpanded']" class="change_arrow">&#9650;</span>
-                </div>
-                <p id='answer' *ngIf="key['isexpanded']" class="answer_section"> {{ key['answer'] }}</p>
-                <hr [ngClass]="objectArray.length !=  key['slNo'] ? 'question_line': 'hide_line' "
-                    class="question_line">
-            </div>
-        </div>
-    </div>
-    <div class="back-top" [class.hidden]="isHiddenOnScroll" style="display: block;">
-        <a class="img-circle" (click)="scrollToTop()">
-            <i class="fa fa-angle-up" aria-hidden="true"></i>
+        <a [href]="'/products#' + module.id" class="module-learn-more">
+          Learn More <i class="fa fa-arrow-right"></i>
         </a>
+      </div>
     </div>
-</body>
+  </div>
+</section>
 
-</html>
+<!-- Integrations Section -->
+<section class="integrations-section">
+  <div class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Seamless Integrations</h2>
+      <p class="section-subtitle">Connect with the tools and platforms you already use</p>
+    </div>
+    
+    <div class="integrations-grid">
+      <div class="integration-logo">
+        <span class="integration-text">Okta</span>
+      </div>
+      <div class="integration-logo">
+        <span class="integration-text">Google</span>
+      </div>
+      <div class="integration-logo">
+        <span class="integration-text">AWS</span>
+      </div>
+      <div class="integration-logo">
+        <span class="integration-text">WhatsApp</span>
+      </div>
+      <div class="integration-logo">
+        <span class="integration-text">PayTM</span>
+      </div>
+      <div class="integration-logo">
+        <span class="integration-text">CCAvenue</span>
+      </div>
+    </div>
+    
+    <div class="integrations-footer">
+      <p>And many more integrations available through our API</p>
+      <a href="#contact" class="btn-secondary">View All Integrations</a>
+    </div>
+  </div>
+</section>
 
-<!-- <section style="height: 90%;">
-        <div>
-            <div>
-                <h4>We are coming soon!</h4>
-            </div>
+<!-- Industries Section -->
+<section class="industries-section">
+  <div class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Industries We Serve</h2>
+      <p class="section-subtitle">Tailored solutions for diverse industry needs</p>
+    </div>
+    
+    <div class="industries-grid">
+      <div class="industry-card">
+        <div class="industry-icon">
+          <i class="fa fa-shopping-cart"></i>
         </div>
-    </section> -->
+        <h3 class="industry-title">Retail</h3>
+        <ul class="industry-list">
+          <li>Retail Chain</li>
+          <li>Bakery Chain</li>
+          <li>QSR Chain</li>
+          <li>Food Chain</li>
+        </ul>
+        <a href="/products" class="industry-link">View Solutions</a>
+      </div>
+      
+      <div class="industry-card">
+        <div class="industry-icon">
+          <i class="fa fa-industry"></i>
+        </div>
+        <h3 class="industry-title">Manufacturing</h3>
+        <ul class="industry-list">
+          <li>Manufacturing</li>
+          <li>Food Processing</li>
+          <li>Assembling</li>
+          <li>Production Units</li>
+        </ul>
+        <a href="/products" class="industry-link">View Solutions</a>
+      </div>
+      
+      <div class="industry-card">
+        <div class="industry-icon">
+          <i class="fa fa-wrench"></i>
+        </div>
+        <h3 class="industry-title">Service</h3>
+        <ul class="industry-list">
+          <li>Salons & Spas</li>
+          <li>Service Stations</li>
+          <li>Beauty Parlours</li>
+          <li>Therapy Centers</li>
+        </ul>
+        <a href="/products" class="industry-link">View Solutions</a>
+      </div>
+      
+      <div class="industry-card">
+        <div class="industry-icon">
+          <i class="fa fa-laptop"></i>
+        </div>
+        <h3 class="industry-title">D2C</h3>
+        <ul class="industry-list">
+          <li>Beauty & Personal Care</li>
+          <li>Health & Wellness</li>
+          <li>Home & Life Style</li>
+          <li>Fashion & Apparel</li>
+        </ul>
+        <a href="/products" class="industry-link">View Solutions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="pricing-section">
+  <div class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Flexible Pricing</h2>
+      <p class="section-subtitle">Choose from our standard plans, industry-specific packages, or custom pricing tailored to your unique business needs</p>
+    </div>
+    
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3 class="pricing-title">Standard</h3>
+        <p class="pricing-subtitle">For growing businesses</p>
+        <div class="pricing-price">
+          <span class="pricing-amount">Contact Us</span>
+          <span class="pricing-period">Flexible pricing options</span>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fa fa-check"></i> All Core Modules</li>
+          <li><i class="fa fa-check"></i> Cloud Storage</li>
+          <li><i class="fa fa-check"></i> Email Support</li>
+          <li><i class="fa fa-check"></i> Monthly Updates</li>
+          <li><i class="fa fa-check"></i> User Training</li>
+        </ul>
+        <a href="#contact" class="pricing-btn">Learn More</a>
+      </div>
+      
+      <div class="pricing-card featured">
+        <div class="pricing-badge">Most Popular</div>
+        <h3 class="pricing-title">Industry Specific</h3>
+        <p class="pricing-subtitle">Tailored for your sector</p>
+        <div class="pricing-price">
+          <span class="pricing-amount">Contact Us</span>
+          <span class="pricing-period">Custom industry solutions</span>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fa fa-check"></i> Everything in Standard</li>
+          <li><i class="fa fa-check"></i> Industry Templates</li>
+          <li><i class="fa fa-check"></i> Priority Support</li>
+          <li><i class="fa fa-check"></i> Custom Reports</li>
+          <li><i class="fa fa-check"></i> Dedicated Manager</li>
+          <li><i class="fa fa-check"></i> API Access</li>
+        </ul>
+        <a href="#contact" class="pricing-btn primary">Get Started</a>
+      </div>
+      
+      <div class="pricing-card">
+        <h3 class="pricing-title">Enterprise</h3>
+        <p class="pricing-subtitle">For large organizations</p>
+        <div class="pricing-price">
+          <span class="pricing-amount">Custom</span>
+          <span class="pricing-period">Tailored to your needs</span>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fa fa-check"></i> Everything in Industry</li>
+          <li><i class="fa fa-check"></i> Custom Development</li>
+          <li><i class="fa fa-check"></i> 24/7 Phone Support</li>
+          <li><i class="fa fa-check"></i> SLA Guarantees</li>
+          <li><i class="fa fa-check"></i> On-Premise Option</li>
+          <li><i class="fa fa-check"></i> White Label</li>
+        </ul>
+        <a href="#contact" class="pricing-btn">Contact Sales</a>
+      </div>
+    </div>
+    
+    <div class="pricing-footer">
+      <p>Not sure which plan is right for you?</p>
+      <a href="#contact" class="btn-secondary">Schedule a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- Partner Section -->
+<section class="partner-section">
+  <div class="partner-container">
+    <div class="partner-content">
+      <h2 class="partner-title">Become a Mobitrix Partner</h2>
+      <p class="partner-description">Join our partner network and unlock new business opportunities by selling our cutting-edge ERP software. Together, let's empower businesses to grow and thrive.</p>
+      
+      <div class="partner-benefits">
+        <div class="partner-benefit">
+          <div class="partner-benefit-icon">
+            <i class="fa fa-graduation-cap"></i>
+          </div>
+          <div class="partner-benefit-text">
+            <h4>Comprehensive Training</h4>
+            <p>Get access to in-depth training programs</p>
+          </div>
+        </div>
+        
+        <div class="partner-benefit">
+          <div class="partner-benefit-icon">
+            <i class="fa fa-money"></i>
+          </div>
+          <div class="partner-benefit-text">
+            <h4>Competitive Incentives</h4>
+            <p>Earn attractive commissions and rewards</p>
+          </div>
+        </div>
+        
+        <div class="partner-benefit">
+          <div class="partner-benefit-icon">
+            <i class="fa fa-line-chart"></i>
+          </div>
+          <div class="partner-benefit-text">
+            <h4>Business Growth</h4>
+            <p>Unlock new revenue opportunities</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="partner-cta">
+        <a href="/partner-with-us" class="btn-primary">Become a Partner</a>
+        <a href="/partner-with-us" class="btn-secondary">Learn More</a>
+      </div>
+      
+      <div class="partner-stats">
+        <div class="partner-stat">
+          <div class="partner-stat-number">100+</div>
+          <div class="partner-stat-label">Partners</div>
+        </div>
+        <div class="partner-stat">
+          <div class="partner-stat-number">50+</div>
+          <div class="partner-stat-label">Cities</div>
+        </div>
+        <div class="partner-stat">
+          <div class="partner-stat-number">24/7</div>
+          <div class="partner-stat-label">Support</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="partner-image">
+      <img src="assets/images/business-report.jpg" alt="Partnership" />
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+  <div class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Get Started Today</h2>
+      <p class="section-subtitle">Ready to transform your business? Contact us for a free consultation</p>
+    </div>
+    
+    <div class="contact-form-wrapper">
+      <form [formGroup]="createSetUpForm" (ngSubmit)="onSubmitClick()" class="modern-contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" formControlName="name" placeholder="John Doe" class="form-control">
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" formControlName="phone" placeholder="+91 9876543210" class="form-control">
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" formControlName="email" placeholder="john@company.com" class="form-control">
+          </div>
+          <div class="form-group">
+            <label>Company Name *</label>
+            <input type="text" formControlName="companyName" placeholder="Your Company" class="form-control">
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label>Industry *</label>
+            <select formControlName="industryName" class="form-control">
+              <option value="">Select Industry</option>
+              <option *ngFor="let industry of industries" [value]="industry">{{ industry }}</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Company Type *</label>
+            <select formControlName="companyType" class="form-control">
+              <option value="">Select Type</option>
+              <option *ngFor="let type of types" [value]="type">{{ type }}</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-group full-width">
+          <label>Module of Interest *</label>
+          <select formControlName="moduleName" class="form-control">
+            <option value="">Select Module</option>
+            <option *ngFor="let module of modules" [value]="module">{{ module }}</option>
+          </select>
+        </div>
+        
+        <div class="form-group full-width">
+          <label>Message *</label>
+          <textarea formControlName="message" rows="4" placeholder="Tell us about your requirements..." class="form-control"></textarea>
+        </div>
+        
+        <button type="submit" class="submit-btn" [disabled]="createSetUpForm.invalid">
+          Send Message <i class="fa fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
