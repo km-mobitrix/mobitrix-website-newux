@@ -10,6 +10,7 @@ import { FooterComponent } from './footer/footer.component';
 import { CareerComponent } from './career/career.component';
 import { PartnerWithUsComponent } from './partner-with-us/partner-with-us.component';
 import { AboutUsComponent } from './about-us/about-us.component';
+import { ProductsComponent } from './products/products.component';
 
 
 const routes: Routes = [
