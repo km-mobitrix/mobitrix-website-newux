@@ -92,8 +92,8 @@
   left: 0;
   width: 0;
   height: 3px;
-  background: linear-gradient(90deg, var(--primary-blue), var(--light-blue));
-  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: var(--primary-blue);
+  transition: width 0.2s ease;
   border-radius: 2px;
 }
 
