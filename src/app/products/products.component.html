@@ -20,9 +20,19 @@
         
         <div class="product-features">
           <h3>Key Features</h3>
-          <ul>
-            <li *ngFor="let feature of product.features">{{ feature }}</li>
-          </ul>
+          <div class="features-accordion">
+            <div *ngFor="let feature of product.features" class="feature-item">
+              <div class="feature-header" (click)="toggleFeature(product, feature)" [class.active]="feature.expanded">
+                <span class="feature-icon">
+                  <i class="fa" [class.fa-plus]="!feature.expanded" [class.fa-minus]="feature.expanded"></i>
+                </span>
+                <span class="feature-title">{{ feature.title }}</span>
+              </div>
+              <div class="feature-content" [class.expanded]="feature.expanded">
+                <p>{{ feature.description }}</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
