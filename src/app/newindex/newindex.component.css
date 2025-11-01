@@ -84,24 +84,24 @@
 
 .cta-btn {
   display: inline-block;
-  padding: 18px 45px;
-  background: linear-gradient(135deg, #ff6b35 0%, #ff8659 100%);
+  padding: 16px 40px;
+  background: var(--accent-orange);
   color: var(--white);
-  border-radius: 50px;
+  border-radius: var(--radius-md);
   font-weight: 600;
-  font-size: 1.125rem;
+  font-size: 1.1rem;
   text-decoration: none;
-  transition: all 0.3s ease;
-  box-shadow: 0 15px 35px rgba(255, 107, 53, 0.4);
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-md);
   animation: fadeInUp 0.8s ease-out 0.3s backwards;
   border: none;
   cursor: pointer;
 }
 
 .cta-btn:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 20px 45px rgba(255, 107, 53, 0.5);
-  background: linear-gradient(135deg, #ff8659 0%, #ffa078 100%);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  background: #D97700;
 }
 
 /* Key Features Section - 2025 Modern Design */
