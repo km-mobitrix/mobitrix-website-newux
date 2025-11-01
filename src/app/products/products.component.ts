@@ -1,17 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 
-interface FeatureDetail {
-  title: string;
-  description: string;
-  expanded?: boolean;
-}
-
 interface Product {
   id: string;
   title: string;
   description: string;
-  image: string;
-  features: FeatureDetail[];
+  icon: string;
 }
 
 @Component({
@@ -24,48 +17,88 @@ export class ProductsComponent implements OnInit {
   products: Product[] = [
     {
       id: 'retail-store',
-      title: 'Manage Retail Store',
+      title: 'Retail Store Management',
       description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities.',
-      image: 'assets/images/giphy2.gif',
-      features: [
-        { title: 'Retail staff onboarding & Deboarding', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Manage Shift & Attendance for retail chain', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Record store activities such as cleaning & make-ups', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Manage Retail store level approvals for attendance, leave, etc', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Customised reporting by store staff & supervisors', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Initiate feedback from Retail store and centrally address them', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Manage remittances from retail stores to central office', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Manage retail store level B2B customers', description: 'Our Retail Store Management module streamlines retail operations, enhancing efficiency and productivity. Key features include retail staff onboarding and deboarding, shift and attendance management, and record-keeping for store activities. The module enables customized reporting by store staff and supervisors, facilitating informed decision-making. Additionally, it allows for centralized feedback management and prompt issue resolution. The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false }
-      ]
+      icon: 'fa-store'
     },
     {
-      id: 'sale',
-      title: 'Sale',
-      description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Key features include customizable reservation management, a point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types.',
-      image: 'assets/images/salesContent.jpg',
-      features: [
-        { title: 'Manage reservations based on your business requirements', description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Key features include customizable reservation management, a point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types. The module also enables efficient management of quotations and proforma invoices, GST-compliant invoicing, and QR-based coupon redemption. Real-time reports provide actionable insights, supporting informed decision-making and optimizing sales strategies. By automating sales processes, businesses can enhance customer experiences, reduce errors, and increase revenue, ultimately driving business success and competitiveness in the market.', expanded: false },
-        { title: 'Point of Sales system for quick check-outs', description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Key features include customizable reservation management, a point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types. The module also enables efficient management of quotations and proforma invoices, GST-compliant invoicing, and QR-based coupon redemption. Real-time reports provide actionable insights, supporting informed decision-making and optimizing sales strategies. By automating sales processes, businesses can enhance customer experiences, reduce errors, and increase revenue, ultimately driving business success and competitiveness in the market.', expanded: false },
-        { title: 'Single point dashboard for managing Walk-in, Pick-up & Other types of customers', description: 'The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Manage Quotations & Proforma Invoices', description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Key features include customizable reservation management, a point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types. The module also enables efficient management of quotations and proforma invoices, GST-compliant invoicing, and QR-based coupon redemption. Real-time reports provide actionable insights, supporting informed decision-making and optimizing sales strategies. By automating sales processes, businesses can enhance customer experiences, reduce errors, and increase revenue, ultimately driving business success and competitiveness in the market.', expanded: false },
-        { title: 'GST invoicing & reports', description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Key features include customizable reservation management, a point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types. The module also enables efficient management of quotations and proforma invoices, GST-compliant invoicing, and QR-based coupon redemption. Real-time reports provide actionable insights, supporting informed decision-making and optimizing sales strategies. By automating sales processes, businesses can enhance customer experiences, reduce errors, and increase revenue, ultimately driving business success and competitiveness in the market.', expanded: false },
-        { title: 'QR based Coupon redemption system', description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Key features include customizable reservation management, a point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types. The module also enables efficient management of quotations and proforma invoices, GST-compliant invoicing, and QR-based coupon redemption. Real-time reports provide actionable insights, supporting informed decision-making and optimizing sales strategies. By automating sales processes, businesses can enhance customer experiences, reduce errors, and increase revenue, ultimately driving business success and competitiveness in the market.', expanded: false },
-        { title: 'Reports that support decision making', description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Key features include customizable reservation management, a point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types. The module also enables efficient management of quotations and proforma invoices, GST-compliant invoicing, and QR-based coupon redemption. Real-time reports provide actionable insights, supporting informed decision-making and optimizing sales strategies. By automating sales processes, businesses can enhance customer experiences, reduce errors, and increase revenue, ultimately driving business success and competitiveness in the market.', expanded: false }
-      ]
+      id: 'sales',
+      title: 'Sales Management',
+      description: 'Our Sales Management module streamlines sales processes, driving business growth and customer satisfaction. Features include customizable reservation management, point of sale system for quick check-outs, and a single-point dashboard for managing diverse customer types.',
+      icon: 'fa-money'
     },
     {
       id: 'purchase',
-      title: 'Purchase',
+      title: 'Purchase Management',
       description: 'Our Purchase Management module simplifies procurement processes, ensuring compliance and efficiency. The module enables GST-compliant purchase invoicing, streamlined purchase order management, and robust reporting capabilities.',
-      image: 'assets/images/business-report.jpg',
-      features: [
-        { title: 'GST purchase invoicing', description: 'The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Manage Purchase orders', description: 'The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'GST reports', description: 'The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false },
-        { title: 'Intelligent Purchase reports', description: 'The solution also manages remittances from retail stores to the central office and maintains B2B customer relationships at the store level. By automating these processes, retailers can improve compliance, reduce costs, and focus on delivering exceptional customer experiences across their retail chain.', expanded: false }
-      ]
+      icon: 'fa-shopping-cart'
+    },
+    {
+      id: 'order',
+      title: 'Order Management',
+      description: 'Our Order Management module streamlines the entire order cycle, enabling efficient management of orders across parent and child locations. The module allows for separate order management for different inventory types.',
+      icon: 'fa-file-text-o'
+    },
+    {
+      id: 'inventory',
+      title: 'Inventory Management',
+      description: 'Our Inventory Management module empowers businesses to take full control of their stock, enabling informed decision-making and optimized operations. Track waste records, facilitate periodic inventory counting, and manage inventory flow.',
+      icon: 'fa-cubes'
+    },
+    {
+      id: 'production',
+      title: 'Production Management',
+      description: 'Our Production Management module streamlines manufacturing operations, enabling businesses to efficiently manage production of semi-finished goods, finished goods, and Make-To-Order products.',
+      icon: 'fa-industry'
+    },
+    {
+      id: 'account',
+      title: 'Account & Finance',
+      description: 'Our Account & Finance Management module provides a comprehensive solution for managing financial operations. Enable efficient management of accounting ledgers, expense tracking, and receivables management.',
+      icon: 'fa-calculator'
+    },
+    {
+      id: 'resource',
+      title: 'Resource Control',
+      description: 'Our Resource Control Management module enables businesses to optimize asset utilization and streamline maintenance operations. Provides centralized view of assets, tracking performance and warranty details.',
+      icon: 'fa-cog'
+    },
+    {
+      id: 'security',
+      title: 'Security Management',
+      description: 'Our Security Management module provides a robust solution for managing access control and security protocols. Enable efficient management of security gates, visitor registration, and appointment scheduling.',
+      icon: 'fa-shield'
+    },
+    {
+      id: 'crm',
+      title: 'CRM Management',
+      description: 'Our CRM Management module empowers businesses to build strong customer relationships and drive sales growth. Manage offers and schemes across multiple channels, centralized feedback management.',
+      icon: 'fa-users'
+    },
+    {
+      id: 'hr',
+      title: 'HR Management',
+      description: 'Our HR Management module streamlines HR operations, enabling businesses to efficiently manage employee lifecycle processes. Comprehensively handle HR policies including payroll, attendance, leave, shift management.',
+      icon: 'fa-user-circle'
+    },
+    {
+      id: 'reports',
+      title: 'Report & Analytics',
+      description: 'Our Report Management module provides a centralized platform for data analysis and decision-making. Features company-wide leaderboard for snapshot view, customizable dashboards for real-time monitoring.',
+      icon: 'fa-bar-chart'
+    },
+    {
+      id: 'admin',
+      title: 'Administration',
+      description: 'Our Administration Management module provides a robust framework for managing system settings and access controls. Enable administrators to manage users, user groups, and access rights.',
+      icon: 'fa-cogs'
+    },
+    {
+      id: 'communication',
+      title: 'Digital Communication',
+      description: 'Our Digital Communication module enhances engagement and streamlines interactions across the organization. Digiboard feature enables businesses to display dynamic content at various locations.',
+      icon: 'fa-comments'
     }
-    // Add remaining products similarly...
   ];
 
   constructor() { }
@@ -73,21 +106,7 @@ export class ProductsComponent implements OnInit {
   ngOnInit(): void {
   }
 
-  toggleFeature(product: Product, feature: FeatureDetail): void {
-    // Close all other features in the same product
-    product.features.forEach(f => {
-      if (f !== feature) {
-        f.expanded = false;
-      }
-    });
-    // Toggle the clicked feature
-    feature.expanded = !feature.expanded;
-  }
-
-  scrollToProduct(productId: string): void {
-    const element = document.getElementById(productId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+  scrollToTop(): void {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 }

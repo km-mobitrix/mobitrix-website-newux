@@ -1,40 +1,38 @@
-<div class="products-page">
-  <!-- Hero Section -->
-  <section class="products-hero">
-    <h1>Our Products</h1>
-    <p>Comprehensive ERP solutions designed to streamline your business operations and drive growth</p>
-  </section>
+<!-- Modern Products Page - Rebuilt to Match Reference -->
 
-  <!-- Products Grid -->
+<!-- Hero Section -->
+<section class="products-hero-modern">
+  <div class="products-hero-content">
+    <div class="hero-badge">Complete ERP Suite</div>
+    <h1 class="hero-title">
+      Our <span class="title-highlight">Products</span>
+    </h1>
+    <p class="hero-description">
+      Explore our comprehensive suite of modules designed to streamline every aspect of your business operations
+    </p>
+    <div class="hero-cta-buttons">
+      <a href="#contact" class="btn-primary">Request Demo <i class="fa fa-arrow-right"></i></a>
+      <a href="#contact" class="btn-secondary">Contact Sales</a>
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="products-grid-section">
   <div class="products-container">
-    <div *ngFor="let product of products" [id]="product.id" class="product-card">
-      <div class="product-header">
-        <h2>{{ product.title }}</h2>
-        <p>{{ product.description }}</p>
-      </div>
-      
-      <div class="product-content">
-        <div class="product-image">
-          <img [src]="product.image" [alt]="product.title" />
-        </div>
-        
-        <div class="product-features">
-          <h3>Key Features</h3>
-          <div class="features-accordion">
-            <div *ngFor="let feature of product.features" class="feature-item">
-              <div class="feature-header" (click)="toggleFeature(product, feature)" [class.active]="feature.expanded">
-                <span class="feature-icon">
-                  <i class="fa" [class.fa-plus]="!feature.expanded" [class.fa-minus]="feature.expanded"></i>
-                </span>
-                <span class="feature-title">{{ feature.title }}</span>
-              </div>
-              <div class="feature-content" [class.expanded]="feature.expanded">
-                <p>{{ feature.description }}</p>
-              </div>
-            </div>
+    <div class="products-grid-modern">
+      <div class="product-card-clean" *ngFor="let product of products" [id]="product.id">
+        <div class="product-icon-wrapper">
+          <div class="product-icon">
+            <i class="fa {{ product.icon }}"></i>
           </div>
         </div>
+        <h3 class="product-card-title">{{ product.title }}</h3>
+        <p class="product-card-description">{{ product.description }}</p>
+        <a href="#contact" class="product-learn-more">
+          Learn More <i class="fa fa-arrow-right"></i>
+        </a>
       </div>
     </div>
   </div>
-</div>
+</section>

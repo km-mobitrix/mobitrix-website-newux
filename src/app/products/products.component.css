@@ -1,236 +1,223 @@
-/* Products Page Styles */
+/* Modern Products Page CSS - Salesforce Colors */
 
-.products-hero {
-  background: linear-gradient(135deg, #032D60 0%, #0070D2 100%);
-  padding: 6rem 5% 4rem;
+/* Hero Section */
+.products-hero-modern {
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+  padding: 140px 5% 80px;
   text-align: center;
-  margin-top: 70px;
 }
 
-.products-hero h1 {
+.products-hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: rgba(0, 112, 210, 0.1);
+  color: var(--primary-blue);
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(0, 112, 210, 0.2);
+}
+
+.hero-title {
   font-size: clamp(2.5rem, 5vw, 3.5rem);
   font-weight: 700;
-  color: var(--white);
-  margin-bottom: 1rem;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
 }
 
-.products-hero p {
-  font-size: clamp(1.1rem, 2vw, 1.3rem);
-  color: rgba(255, 255, 255, 0.9);
-  max-width: 800px;
-  margin: 0 auto;
+.title-highlight {
+  color: var(--primary-blue);
 }
 
-/* Product Grid */
-.products-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 4rem 5%;
-}
-
-.product-card {
-  background: var(--white);
-  border-radius: 16px;
-  overflow: hidden;
-  margin-bottom: 4rem;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-  transition: all 0.3s ease;
-}
-
-.product-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
-}
-
-.product-header {
-  padding: 3rem 3rem 2rem;
-  background: linear-gradient(135deg, #f8fbff 0%, #ffffff 100%);
-}
-
-.product-header h2 {
-  font-size: clamp(1.75rem, 3vw, 2.25rem);
-  font-weight: 700;
-  color: var(--dark-blue);
-  margin-bottom: 1rem;
-}
-
-.product-header p {
-  font-size: 1.125rem;
+.hero-description {
+  font-size: 1.25rem;
   color: var(--text-light);
-  line-height: 1.8;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-.product-content {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  padding: 3rem;
-}
-
-.product-image {
-  position: relative;
-  border-radius: 12px;
-  overflow: hidden;
+.hero-cta-buttons {
   display: flex;
-  align-items: center;
   justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
-.product-image img {
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
-  border-radius: 12px;
-  transition: transform 0.3s ease;
+/* Products Grid Section */
+.products-grid-section {
+  padding: 4rem 5% 6rem;
+  background: var(--white);
 }
 
-.product-card:hover .product-image img {
-  transform: scale(1.05);
+.products-container {
+  max-width: 1400px;
+  margin: 0 auto;
 }
 
-.product-features {
+.products-grid-modern {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+/* Product Card */
+.product-card-clean {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 0;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
   display: flex;
   flex-direction: column;
 }
 
-.product-features h3 {
+.product-card-clean:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--primary-blue);
+}
+
+.product-icon-wrapper {
+  background: linear-gradient(135deg, rgba(0, 112, 210, 0.05), rgba(27, 150, 255, 0.05));
+  padding: 3rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 180px;
+}
+
+.product-icon {
+  width: 90px;
+  height: 90px;
+  background: linear-gradient(135deg, var(--primary-blue), var(--light-blue));
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0, 112, 210, 0.3);
+}
+
+.product-card-clean:hover .product-icon {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 12px 32px rgba(0, 112, 210, 0.4);
+}
+
+.product-icon i {
+  font-size: 40px;
+  color: var(--white);
+}
+
+.product-card-title {
   font-size: 1.5rem;
   font-weight: 600;
-  color: var(--dark-blue);
-  margin-bottom: 1.5rem;
-}
-
-/* Accordion Styles */
-.features-accordion {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.feature-item {
-  border: 1px solid rgba(0, 124, 195, 0.15);
-  border-radius: 8px;
-  overflow: hidden;
-  transition: all 0.3s ease;
-}
-
-.feature-item:hover {
-  border-color: var(--primary-blue);
-  box-shadow: 0 2px 8px rgba(0, 124, 195, 0.1);
-}
-
-.feature-header {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 1rem;
-  cursor: pointer;
-  background: var(--white);
-  transition: all 0.3s ease;
-  user-select: none;
-}
-
-.feature-header:hover {
-  background: rgba(0, 124, 195, 0.05);
-}
-
-.feature-header.active {
-  background: rgba(0, 124, 195, 0.08);
-}
-
-.feature-icon {
-  flex-shrink: 0;
-  width: 24px;
-  height: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--primary-blue);
-  color: var(--white);
-  border-radius: 50%;
-  font-size: 12px;
-  transition: all 0.2s ease;
-}
-
-.feature-header.active .feature-icon {
-  background: var(--accent-orange);
-}
-
-.feature-title {
-  font-size: 14px;
-  font-weight: 500;
   color: var(--text-dark);
-  line-height: 1.5;
-  flex: 1;
+  margin: 0;
+  padding: 2rem 2rem 1rem;
+  line-height: 1.3;
 }
 
-.feature-content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.4s ease, padding 0.4s ease;
-  background: rgba(0, 124, 195, 0.02);
-}
-
-.feature-content.expanded {
-  max-height: 1000px;
-  padding: 1rem;
-  border-top: 1px solid rgba(0, 124, 195, 0.1);
-}
-
-.feature-content p {
-  font-size: 14px;
+.product-card-description {
+  font-size: 15px;
   color: var(--text-light);
   line-height: 1.7;
   margin: 0;
+  padding: 0 2rem;
+  flex: 1;
 }
 
-/* Alternating Layout */
-.product-card:nth-child(even) .product-content {
-  grid-template-columns: 1fr 1fr;
+.product-learn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary-blue);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  padding: 1.5rem 2rem 2rem;
+  transition: all 0.2s ease;
 }
 
-.product-card:nth-child(even) .product-image {
-  order: 2;
+.product-learn-more:hover {
+  color: var(--primary-blue-hover);
+  gap: 0.75rem;
 }
 
-.product-card:nth-child(even) .product-features {
-  order: 1;
+.product-learn-more i {
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.product-learn-more:hover i {
+  transform: translateX(3px);
 }
 
 /* Responsive Design */
+@media (max-width: 1200px) {
+  .products-grid-modern {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+}
+
 @media (max-width: 768px) {
-  .products-hero {
-    padding: 4rem 5% 3rem;
-    margin-top: 60px;
+  .products-hero-modern {
+    padding: 120px 5% 60px;
   }
-
-  .product-content {
+  
+  .products-grid-modern {
     grid-template-columns: 1fr;
-    gap: 2rem;
-    padding: 2rem;
-  }
-
-  .product-card:nth-child(even) .product-image {
-    order: 1;
-  }
-
-  .product-card:nth-child(even) .product-features {
-    order: 2;
-  }
-
-  .product-image img {
-    height: 300px;
-  }
-
-  .product-header {
-    padding: 2rem;
   }
   
-  .feature-title {
-    font-size: 13px;
+  .hero-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
   }
   
-  .feature-content p {
-    font-size: 13px;
+  .hero-cta-buttons .btn-primary,
+  .hero-cta-buttons .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-icon-wrapper {
+    padding: 2rem 1rem;
+    min-height: 150px;
+  }
+  
+  .product-icon {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .product-icon i {
+    font-size: 32px;
+  }
+  
+  .product-card-title {
+    font-size: 1.25rem;
+    padding: 1.5rem 1.5rem 1rem;
+  }
+  
+  .product-card-description {
+    padding: 0 1.5rem;
+    font-size: 14px;
+  }
+  
+  .product-learn-more {
+    padding: 1.5rem;
   }
 }
