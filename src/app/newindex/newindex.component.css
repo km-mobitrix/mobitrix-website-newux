@@ -427,16 +427,6 @@
   .microvertical-box {
     padding: 2rem 1rem;
   }
-  
-  .item_icon {
-    width: 70px;
-    height: 70px;
-  }
-  
-  .item_icon img {
-    width: 40px;
-    height: 40px;
-  }
 }
 
 @media (max-width: 480px) {
