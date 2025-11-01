@@ -53,6 +53,10 @@ const routes: Routes = [
   {
     path:'about-us',
     component: AboutUsComponent
+  },
+  {
+    path:'products',
+    component: ProductsComponent
   }
 ]
 @NgModule({
