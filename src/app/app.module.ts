@@ -15,6 +15,7 @@ import { FooterComponent } from './footer/footer.component';
 import { CareerComponent } from './career/career.component';
 import { PartnerWithUsComponent } from './partner-with-us/partner-with-us.component';
 import { AboutUsComponent } from './about-us/about-us.component';
+import { ProductsComponent } from './products/products.component';
 import { ToastrModule } from 'ngx-toastr';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { LoaderComponent } from './common/loader/loader.component';
