@@ -1,0 +1,30 @@
+<div class="products-page">
+  <!-- Hero Section -->
+  <section class="products-hero">
+    <h1>Our Products</h1>
+    <p>Comprehensive ERP solutions designed to streamline your business operations and drive growth</p>
+  </section>
+
+  <!-- Products Grid -->
+  <div class="products-container">
+    <div *ngFor="let product of products" [id]="product.id" class="product-card">
+      <div class="product-header">
+        <h2>{{ product.title }}</h2>
+        <p>{{ product.description }}</p>
+      </div>
+      
+      <div class="product-content">
+        <div class="product-image">
+          <img [src]="product.image" [alt]="product.title" />
+        </div>
+        
+        <div class="product-features">
+          <h3>Key Features</h3>
+          <ul>
+            <li *ngFor="let feature of product.features">{{ feature }}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
