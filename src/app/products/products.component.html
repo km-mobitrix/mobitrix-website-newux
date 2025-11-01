@@ -29,7 +29,7 @@
         </div>
         <h3 class="product-card-title">{{ product.title }}</h3>
         <p class="product-card-description">{{ product.description }}</p>
-        <a href="#contact" class="product-learn-more">
+        <a [routerLink]="['/']" fragment="contact" class="product-learn-more">
           Learn More <i class="fa fa-arrow-right"></i>
         </a>
       </div>
